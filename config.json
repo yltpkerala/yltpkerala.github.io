@@ -1,0 +1,69 @@
+{
+"title": "Youth Leadership Training Program (YLTP)",
+"subtitle": "7-Day Residential Youth Experience",
+"dates": "Dec 27, 2026 – Jan 3, 2027",
+"startIso": "2026-12-27T16:00:00+05:30",
+"endIso": "2027-01-03T18:00:00+05:30",
+"reportingTime": "Dec 27, 4:00 PM",
+"venueShort": "Kothamangalam TOK",
+"venueFullName": "The Art of Living Kothamangalam Njyanakshetram (TOK)",
+"venueAddress": "The Art of Living Kothamangalam Njyanakshetram, Varapetty, Varapetty P.O., Kothamangalam, Kerala 686691",
+"venueMapUrl": "https://www.google.com/maps/search/?api=1&query=The+Art+of+Living+Kothamangalam+Njyanakshetram+Varapetty+Kothamangalam+Kerala+686691",
+"ageGroup": "18 – 40 Years",
+"regLink": "https://aolt.in/1065446",
+"regDisplay": "aolt.in/1065446",
+"specialNote": "",
+"showDonation": false,
+"donationText": "",
+"coordinators": [
+{ "name": "Syam", "phone": "+917012539490" },
+{ "name": "Ayana", "phone": "+918590635519" },
+{ "name": "Devakrishnan", "phone": "+918113091096" },
+{ "name": "Harishma", "phone": "+917592920487" }
+],
+"social": {
+"instagramUrl": "https://www.instagram.com/yltpkerala_aol?evlk=MTkzdGhqOTBwN2VnNw%3D%3D&utm_source=qr",
+"youtubeUrl": "https://www.youtube.com/@yltpkerala_aol",
+"facebookUrl": "https://www.facebook.com/profile.php?id=61597475754952"
+},
+"whatsappCommunityUrl": "",
+"newsletterWebhookUrl": "https://script.google.com/macros/s/AKfycbye6GNb8aV8O4Zh_UUYxjAvA4rGO-_d_xpN3xP1xxHQoc8HWgnOZsiSLv0TUYLbOh5i/exec",
+"videos": [
+{
+"id": "vid-trailer",
+"category": "trailers",
+"title": "YLTP Kerala — 1:30 Official Energy Trailer",
+"duration": "1:30",
+"location": "Kothamangalam TOK",
+"ytId": "",
+"palette": ["#0B2545", "#F26B1D"]
+},
+{
+"id": "vid-exp-1",
+"category": "experience",
+"title": "From Stage Fear to Leading a Team — Youth Voices",
+"duration": "1:45",
+"location": "YLTP Kerala Alumni",
+"ytId": "",
+"palette": ["#1E3A8A", "#F59E0B"]
+},
+{
+"id": "vid-short-1",
+"category": "shorts",
+"title": "Day 1 Strangers → Day 7 Family (YLTP Reel)",
+"duration": "0:32",
+"location": "YLTP Kerala",
+"ytId": "",
+"palette": ["#0D3B2E", "#EAB308"]
+},
+{
+"id": "vid-short-2",
+"category": "shorts",
+"title": "Overthinking & Lack of Focus? 7 Days Changes Everything",
+"duration": "0:42",
+"location": "Kerala Youth",
+"ytId": "",
+"palette": ["#1E1B4B", "#F59E0B"]
+}
+]
+}
