@@ -1,0 +1,139 @@
+{
+  "title": "Youth Leadership Training Program (YLTP)",
+  "subtitle": "7-Day Residential Youth Experience",
+  "dates": "Dec 27, 2026 – Jan 3, 2027",
+  "startIso": "2026-12-27T16:00:00+05:30",
+  "endIso": "2027-01-03T18:00:00+05:30",
+  "reportingTime": "Dec 27, 4:00 PM",
+  "venueShort": "Kothamangalam TOK",
+  "venueFullName": "The Art of Living Kothamangalam Njyanakshetram (TOK)",
+  "venueAddress": "The Art of Living Kothamangalam Njyanakshetram, Varapetty, Varapetty P.O., Kothamangalam, Kerala 686691",
+  "venueMapUrl": "https://www.google.com/maps/search/?api=1&query=The+Art+of+Living+Kothamangalam+Njyanakshetram+Varapetty+Kothamangalam+Kerala+686691",
+  "ageGroup": "18 – 40 Years",
+  "regLink": "https://aolt.in/1065446",
+  "regDisplay": "aolt.in/1065446",
+  "specialNote": "",
+  "showDonation": false,
+  "donationText": "",
+  "coordinators": [
+    { "name": "Syam", "phone": "+917012539490" },
+    { "name": "Ayana", "phone": "+918590635519" },
+    { "name": "Devakrishnan", "phone": "+918113091096" },
+    { "name": "Harishma", "phone": "+917592920487" }
+  ],
+  "social": {
+    "instagramUrl": "https://www.instagram.com/yltpkerala_aol?evlk=MTkzdGhqOTBwN2VnNw%3D%3D&utm_source=qr",
+    "youtubeUrl": "https://www.youtube.com/@yltpkerala_aol",
+    "facebookUrl": "https://www.facebook.com/profile.php?id=61597475754952"
+  },
+  "whatsappCommunityUrl": "https://chat.whatsapp.com/Jf82oH6aJiP1APEzmAAzEE",
+  "newsletterWebhookUrl": "https://script.google.com/macros/s/AKfycbye6GNb8aV8O4Zh_UUYxjAvA4rGO-_d_xpN3xP1xxHQoc8HWgnOZsiSLv0TUYLbOh5i/exec",
+  "videos": [
+    {
+      "id": "vid-trailer",
+      "category": "trailers",
+      "title": "YLTP Kerala — 1:30 Official Energy Trailer",
+      "duration": "1:30",
+      "location": "Kothamangalam TOK",
+      "ytId": "",
+      "palette": ["#0B2545", "#F26B1D"]
+    },
+    {
+      "id": "vid-exp-1",
+      "category": "experience",
+      "title": "From Stage Fear to Leading a Team — Youth Voices",
+      "duration": "1:45",
+      "location": "YLTP Kerala Alumni",
+      "ytId": "",
+      "palette": ["#1E3A8A", "#F59E0B"]
+    },
+    {
+      "id": "vid-short-1",
+      "category": "shorts",
+      "title": "Day 1 Strangers → Day 7 Family (YLTP Reel)",
+      "duration": "0:32",
+      "location": "YLTP Kerala",
+      "ytId": "",
+      "palette": ["#0D3B2E", "#EAB308"]
+    },
+    {
+      "id": "vid-short-2",
+      "category": "shorts",
+      "title": "Overthinking & Lack of Focus? 7 Days Changes Everything",
+      "duration": "0:42",
+      "location": "Kerala Youth",
+      "ytId": "",
+      "palette": ["#1E1B4B", "#F59E0B"]
+    }
+  ],
+  "batches": [
+    {
+      "id": "dec-2026-jan-2027",
+      "featured": true,
+      "status": "upcoming",
+      "badge": "Capturing Memories Soon",
+      "subtitle": "Deeksha Drop: Jan 3, 2027",
+      "title": "2026 December 27 – 2027 January 03",
+      "venue": "Kothamangalam TOK",
+      "description": "This batch's Deeksha Day group photo, 7-day candid photo gallery, 1:30 highlight film, and participant experience-sharing playlist go live right here as the program concludes on January 3.",
+      "coverPhoto": "",
+      "deekshaCaption": "Deeksha Day Group Photo — January 3, 2027",
+      "deekshaSubcaption": "Day 1 Strangers → Day 7 Family",
+      "colors": ["#0B2545", "#F26B1D"],
+      "playlistUrl": "",
+      "videos": [],
+      "photos": [
+        { "day": "Day 1", "title": "Arrival & Icebreakers", "caption": "Checking in at Kothamangalam TOK at 4:00 PM — instant smiles and first friendships.", "src": "", "colors": ["#0B2545", "#F26B1D"] },
+        { "day": "Day 2", "title": "Morning Breath & Energy", "caption": "Sunrise yoga, energizers, and breaking mental barriers together.", "src": "", "colors": ["#D97706", "#F59E0B"] },
+        { "day": "Day 3", "title": "Fearless Speaking & Team Games", "caption": "High-energy outdoor teamwork challenges smashing stage fear.", "src": "", "colors": ["#0D3B2E", "#10B981"] },
+        { "day": "Day 4", "title": "Deep Silence & Inner Clarity", "caption": "Guided meditation sessions replacing overthinking with calm focus.", "src": "", "colors": ["#1E3A8A", "#3B82F6"] },
+        { "day": "Day 5", "title": "Grassroots Community Action", "caption": "Youth stepping out together to uplift local communities with joy.", "src": "", "colors": ["#9A3412", "#F59E0B"] },
+        { "day": "Day 6", "title": "Evening Music, Reflections & Celebration", "caption": "Unforgettable acoustic music, heartfelt sharing, and pure celebration.", "src": "", "colors": ["#312E81", "#EC4899"] },
+        { "day": "Day 7 • Deeksha", "title": "Deeksha Ceremony & New Beginnings", "caption": "Stepping out as confident, service-minded leaders for life.", "src": "", "colors": ["#0B2545", "#F59E0B"] },
+        { "day": "Day 7 • Deeksha", "title": "The Family Group Photo", "caption": "Day 1 strangers leaving as lifelong Kerala youth family.", "src": "", "colors": ["#B45309", "#F26B1D"] }
+      ]
+    },
+    {
+      "id": "june-2026-kothamangalam",
+      "featured": false,
+      "status": "archived",
+      "badge": "Past Batch",
+      "subtitle": "7-Day Residential Batch",
+      "title": "June 21 – 27, 2026",
+      "venue": "Kothamangalam TOK",
+      "description": "Unforgettable monsoon mornings, outdoor team challenges, and Deeksha celebrations at Kothamangalam Jnana Kshethram.",
+      "coverPhoto": "",
+      "deekshaCaption": "Deeksha Day Group Photo — June 2026",
+      "deekshaSubcaption": "Kothamangalam TOK Family",
+      "colors": ["#0D3B2E", "#F59E0B"],
+      "playlistUrl": "",
+      "videos": [],
+      "photos": [
+        { "day": "Group", "title": "Deeksha Day Celebrations", "caption": "Upload your real June 2026 photos to assets/gallery/june-2026/ and paste their paths in src.", "src": "", "colors": ["#0D3B2E", "#10B981"] },
+        { "day": "Activities", "title": "Outdoor Team Challenges", "caption": "High-energy teamwork and leadership tasks.", "src": "", "colors": ["#0B2545", "#F26B1D"] },
+        { "day": "Moments", "title": "Evening Music & Bonding", "caption": "Laughter, reflections, and friendships built to last.", "src": "", "colors": ["#1E3A8A", "#F59E0B"] }
+      ]
+    },
+    {
+      "id": "past-kerala-highlights",
+      "featured": false,
+      "status": "highlights",
+      "badge": "Pan-Kerala Highlights",
+      "subtitle": "Throwback Collection",
+      "title": "YLTP Kerala — Best Moments",
+      "venue": "Across Kerala",
+      "description": "A curated collection of favorite candid photos, laughter, and breakthrough clips from past YLTP Kerala batches.",
+      "coverPhoto": "",
+      "deekshaCaption": "YLTP Kerala Youth Community",
+      "deekshaSubcaption": "7 Days to Reset, Rise & Lead",
+      "colors": ["#1E1B4B", "#F26B1D"],
+      "playlistUrl": "",
+      "videos": [],
+      "photos": [
+        { "day": "Highlights", "title": "Candid Smiles & Laughter", "caption": "Upload past batch highlight shots to assets/gallery/highlights/ and paste their paths in src.", "src": "", "colors": ["#1E1B4B", "#F26B1D"] },
+        { "day": "Highlights", "title": "Sunrise Yoga & Breathwork", "caption": "Starting every morning energized together.", "src": "", "colors": ["#B45309", "#F59E0B"] },
+        { "day": "Highlights", "title": "Lifelong Friendships", "caption": "From across all 14 districts of Kerala.", "src": "", "colors": ["#0B2545", "#10B981"] }
+      ]
+    }
+  ]
+}
