@@ -1,0 +1,2177 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YLTP Kerala — The Art of Living | 7 Days to Reset, Rise &amp; Lead</title>
+  <meta name="description" content="Youth Leadership Training Program (YLTP Kerala) by The Art of Living (@yltpkerala_aol). 7 Days to Reset, Rise & Lead. Upcoming batch: Dec 27, 2026 – Jan 3, 2027 at Kothamangalam TOK." />
+  <meta property="og:title" content="YLTP Kerala — The Art of Living | 7 Days to Reset, Rise & Lead" />
+  <meta property="og:description" content="Unplug to Level Up. A 7-day residential youth leadership experience for ages 18–40. Dec 27, 2026 – Jan 3, 2027 at Kothamangalam TOK." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0B2545" />
+
+  <!-- Google Fonts: Outfit (Display) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FFFBF5',
+            cream: '#FFF4E4',
+            navy: {
+              DEFAULT: '#0B2545',
+              light: '#163A66',
+              dark: '#06172C',
+            },
+            saffron: {
+              DEFAULT: '#F26B1D',
+              hover: '#D95810',
+              soft: '#FFF0E6',
+            },
+            amber: {
+              gold: '#F59E0B',
+              light: '#FEF3C7',
+            },
+          },
+          fontFamily: {
+            display: ['Outfit', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 12px 40px -12px rgba(11, 37, 69, 0.09)',
+            glow: '0 12px 32px -6px rgba(242, 107, 29, 0.38)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Strict overflow protection for mobile devices */
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FFFBF5;
+      color: #0B2545;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Outfit', sans-serif;
+    }
+
+    /* Animated Hero Headline Entrance */
+    .hero-word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(16px);
+      animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes heroRise {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Subtle Shimmer Button Sweep */
+    .btn-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shimmer::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+      transform: skewX(-24deg);
+      animation: shimmerSweep 3.4s infinite;
+    }
+    @keyframes shimmerSweep {
+      0% { left: -120%; }
+      45%, 100% { left: 165%; }
+    }
+
+    /* Warm Hero Background Aura */
+    .hero-aura {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(245, 158, 11, 0.16), transparent 44%),
+        radial-gradient(circle at 86% 12%, rgba(242, 107, 29, 0.13), transparent 42%),
+        radial-gradient(circle at 55% 88%, rgba(11, 37, 69, 0.06), transparent 48%);
+    }
+
+    /* Ambient Batch Archive Marquee */
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeLeft 40s linear infinite;
+    }
+    .marquee-track-reverse {
+      display: flex;
+      width: max-content;
+      animation: marqueeRight 46s linear infinite;
+    }
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes marqueeRight {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0); }
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9999;
+    }
+  </style>
+</head>
+<body class="bg-ivory text-navy antialiased selection:bg-saffron selection:text-white overflow-x-hidden">
+
+  <!-- Celebratory Confetti Overlay -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Toast Notification Stack -->
+  <div id="toast-container" class="fixed bottom-5 right-4 left-4 sm:left-auto sm:w-96 z-[110] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ========================================================= -->
+  <!-- PERSONAL INVITE BANNER (?ref=Name)                        -->
+  <!-- ========================================================= -->
+  <div id="ref-banner" class="hidden bg-gradient-to-r from-navy via-navy-light to-saffron text-white px-4 py-2.5 border-b border-amber-gold/30">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-3 text-xs sm:text-sm font-semibold">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="shrink-0">✨</span>
+        <p class="truncate"><strong id="ref-inviter-name" class="text-amber-light">A friend</strong> personally invited you to experience <strong>YLTP Kerala</strong>!</p>
+      </div>
+      <button type="button" onclick="dismissRefBanner()" aria-label="Dismiss personal invite banner" class="p-1 rounded-lg hover:bg-white/15 text-white/85 hover:text-white shrink-0">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 1. STICKY HEADER (COMPACT & CLIP-FREE ON MOBILE)          -->
+  <!-- ========================================================= -->
+  <header class="sticky top-0 z-50 bg-ivory/92 backdrop-blur-lg border-b border-navy/10 w-full">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2">
+      <!-- Brand + Official AOL Logo -->
+      <a href="#top" class="flex items-center gap-2 sm:gap-2.5 group shrink-0">
+        <div class="aol-logo-slot w-9 h-9 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-white shadow-sm border border-amber-gold/30 flex items-center justify-center p-1 shrink-0 transition-transform group-hover:scale-105">
+          <!-- Loaded via ./assets/aol.png with crisp inline SVG fallback -->
+        </div>
+        <div class="leading-tight">
+          <div class="flex items-center gap-1.5">
+            <span class="font-display font-extrabold text-[15px] sm:text-lg tracking-tight text-navy whitespace-nowrap">YLTP Kerala</span>
+            <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-saffron/10 text-saffron">@yltpkerala_aol</span>
+          </div>
+          <p class="text-[11px] sm:text-xs font-medium text-navy/65 whitespace-nowrap">The Art of Living</p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-navy/75">
+        <a href="#about" class="hover:text-saffron transition-colors">About</a>
+        <a href="#gallery" class="hover:text-saffron transition-colors">Batch Archive</a>
+        <a href="#videos" class="hover:text-saffron transition-colors">YLTP Videos</a>
+        <a href="#venue" class="hover:text-saffron transition-colors">Venue</a>
+        <a href="#faq" class="hover:text-saffron transition-colors">FAQ</a>
+      </nav>
+
+      <!-- Header Right Actions -->
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <a id="header-cta-btn" href="https://aolt.in/1065446" target="_blank" rel="noopener noreferrer" class="btn-shimmer inline-flex items-center gap-1 px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-saffron hover:bg-saffron-hover text-white text-xs sm:text-sm font-bold shadow-md shadow-saffron/25 transition-all whitespace-nowrap">
+          <span id="header-cta-label">Register Now</span>
+          <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+        <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" class="lg:hidden p-2 rounded-xl bg-white border border-navy/10 text-navy hover:text-saffron shrink-0">
+          <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-navy/10 px-4 pt-2 pb-5 shadow-lg">
+      <div class="flex flex-col gap-1 text-sm font-semibold text-navy">
+        <a href="#about" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-ivory">About YLTP</a>
+        <a href="#gallery" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-ivory">Batch Archive</a>
+        <a href="#videos" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-ivory">YLTP Videos</a>
+        <a href="#venue" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-ivory">Venue &amp; Directions</a>
+        <a href="#faq" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-ivory">FAQ</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="w-full overflow-x-hidden">
+
+    <!-- ========================================================= -->
+    <!-- 2. HERO SECTION & 4-STAGE AUTOMATED LIFECYCLE             -->
+    <!-- ========================================================= -->
+    <section id="upcoming" class="hero-aura relative pt-8 pb-14 sm:pt-14 sm:pb-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+          <!-- Left Column: Animated Headline, Countdown & Primary CTAs -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-amber-gold/35 shadow-sm">
+              <span class="flex h-2.5 w-2.5 relative">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-saffron opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-saffron"></span>
+              </span>
+              <span class="text-xs font-bold tracking-wide uppercase text-navy">The Art of Living • Kerala Youth</span>
+              <span class="text-navy/25">•</span>
+              <span class="text-xs font-bold text-saffron" data-field="ageGroup">18 – 40 Years</span>
+            </div>
+
+            <!-- Animated Display Tagline -->
+            <h1 id="hero-headline" class="font-display text-4xl sm:text-5xl lg:text-[3.75rem] font-black tracking-tight text-navy leading-[1.06]">
+              <span class="hero-word" style="animation-delay:0.05s">7 Days to</span>
+              <span class="hero-word text-saffron" style="animation-delay:0.15s">Reset,</span>
+              <span class="hero-word" style="animation-delay:0.25s">Rise &amp;</span>
+              <span class="hero-word text-saffron" style="animation-delay:0.35s">Lead.</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-navy/75 max-w-2xl leading-relaxed">
+              Welcome to <strong class="text-navy">YLTP Kerala</strong> — a high-energy, 7-day residential Youth Leadership Training Program by <strong class="text-navy">The Art of Living</strong>. Unplug from everyday noise, move past stress and overthinking, build fearless confidence, and form lifelong friendships through breathwork, meditation, adventure, and community action.
+            </p>
+
+            <!-- Compact Batch Meta Pills -->
+            <div class="flex flex-wrap gap-2 text-xs font-bold">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-navy/10 text-navy shadow-sm">
+                <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 text-saffron shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                <span data-field="dates">Dec 27, 2026 – Jan 3, 2027</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-navy/10 text-navy shadow-sm">
+                <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 text-saffron shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Reporting: <span data-field="reportingTime">Dec 27, 4:00 PM</span></span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-navy/10 text-navy shadow-sm">
+                <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 text-saffron shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-field="venueShort">Kothamangalam TOK</span>
+              </span>
+            </div>
+
+            <!-- Dynamic 4-Stage Lifecycle Status / Live Countdown -->
+            <div class="pt-1">
+              <!-- Stage 1: Live Countdown -->
+              <div id="countdown-wrapper">
+                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-navy/60 mb-2.5">
+                  <svg viewBox="0 0 24 24" class="w-4 h-4 text-saffron shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
+                  <span>Next YLTP Reporting Countdown</span>
+                </div>
+                <div class="grid grid-cols-4 gap-2.5 sm:gap-3.5 max-w-md">
+                  <div class="bg-white border border-navy/10 rounded-2xl p-3 text-center shadow-sm">
+                    <div id="cd-days" class="font-display text-2xl sm:text-3xl font-black text-navy">00</div>
+                    <div class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-navy/50">Days</div>
+                  </div>
+                  <div class="bg-white border border-navy/10 rounded-2xl p-3 text-center shadow-sm">
+                    <div id="cd-hours" class="font-display text-2xl sm:text-3xl font-black text-navy">00</div>
+                    <div class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-navy/50">Hrs</div>
+                  </div>
+                  <div class="bg-white border border-navy/10 rounded-2xl p-3 text-center shadow-sm">
+                    <div id="cd-mins" class="font-display text-2xl sm:text-3xl font-black text-navy">00</div>
+                    <div class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-navy/50">Mins</div>
+                  </div>
+                  <div class="bg-saffron-soft/60 border border-saffron/30 rounded-2xl p-3 text-center shadow-sm">
+                    <div id="cd-secs" class="font-display text-2xl sm:text-3xl font-black text-saffron">00</div>
+                    <div class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-saffron/85">Secs</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Stage 2 / Stage 3 Automated Status Pill -->
+              <div id="lifecycle-stage-banner" class="hidden max-w-lg rounded-2xl p-4 bg-navy text-white border border-amber-gold/35 shadow-md">
+                <div class="flex items-center gap-3">
+                  <span id="lifecycle-stage-dot" class="w-3 h-3 rounded-full bg-amber-gold animate-pulse shrink-0"></span>
+                  <span id="lifecycle-stage-text" class="font-display font-bold text-sm sm:text-base"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5 pt-1">
+              <a id="hero-primary-cta" href="https://aolt.in/1065446" target="_blank" rel="noopener noreferrer" class="btn-shimmer inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-saffron hover:bg-saffron-hover text-white font-display font-bold text-base shadow-lg shadow-saffron/30 transition-all">
+                <span id="hero-primary-cta-label">Register Now</span>
+                <svg id="hero-primary-cta-icon" viewBox="0 0 24 24" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+
+              <!-- Shown automatically in Stage 3 (Post-Batch Completed) -->
+              <button id="hero-secondary-gallery-btn" type="button" onclick="openBatchModal()" class="hidden items-center justify-center gap-2 px-6 py-4 rounded-full bg-white border-2 border-navy text-navy font-display font-bold text-sm sm:text-base hover:bg-navy hover:text-white transition-all">
+                <i data-lucide="images" class="w-4 h-4"></i>
+                <span>View Batch Gallery</span>
+              </button>
+
+              <!-- Secondary Program Anchor CTA -->
+              <a href="#about" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-white border border-navy/15 hover:border-saffron/50 text-navy hover:text-saffron font-display font-bold text-sm sm:text-base shadow-sm transition-all">
+                <span>Explore YLTP</span>
+                <svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Upcoming Batch Hero Card -->
+          <div class="lg:col-span-5">
+            <div class="relative bg-white rounded-3xl border border-navy/10 shadow-soft overflow-hidden">
+              <div class="bg-navy text-white px-6 py-5 relative overflow-hidden">
+                <div class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-saffron/20 blur-2xl"></div>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span id="card-status-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-saffron text-white text-[11px] font-extrabold uppercase tracking-wider whitespace-nowrap shrink-0">
+                    <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                    <span>Next Batch</span>
+                  </span>
+                  <span class="text-xs font-bold text-amber-gold whitespace-nowrap shrink-0">Limited Seats</span>
+                </div>
+                <h2 class="font-display text-2xl font-extrabold leading-tight" data-field="title">Youth Leadership Training Program (YLTP)</h2>
+                <p class="text-sm text-white/75 mt-0.5" data-field="subtitle">7-Day Residential Youth Experience</p>
+              </div>
+
+              <div class="p-5 sm:p-6 space-y-3.5">
+                <!-- Dates & Reporting Time -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-ivory border border-navy/5">
+                    <div class="w-9 h-9 rounded-xl bg-saffron/10 text-saffron flex items-center justify-center shrink-0">
+                      <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/></svg>
+                    </div>
+                    <div class="min-w-0">
+                      <div class="text-[11px] font-bold uppercase tracking-wider text-navy/50">Dates</div>
+                      <div class="text-sm font-bold text-navy leading-snug" data-field="dates">Dec 27, 2026 – Jan 3, 2027</div>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-ivory border border-navy/5">
+                    <div class="w-9 h-9 rounded-xl bg-amber-gold/15 text-amber-700 flex items-center justify-center shrink-0">
+                      <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <div class="min-w-0">
+                      <div class="text-[11px] font-bold uppercase tracking-wider text-navy/50">Reporting Time</div>
+                      <div class="text-sm font-bold text-navy leading-snug" data-field="reportingTime">Dec 27, 4:00 PM</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Venue + Stacked Get Directions Button -->
+                <div class="p-3.5 rounded-2xl bg-ivory border border-navy/5 space-y-3">
+                  <div class="flex items-start gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-navy/10 text-navy flex items-center justify-center shrink-0">
+                      <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div class="min-w-0 flex-1">
+                      <div class="text-[11px] font-bold uppercase tracking-wider text-navy/50">Venue</div>
+                      <div class="text-sm font-bold text-navy leading-snug" data-field="venueShort">Kothamangalam TOK</div>
+                      <div class="text-xs text-navy/65 mt-0.5 leading-snug" data-field="venueFullName">The Art of Living Kothamangalam Njyanakshetram (TOK)</div>
+                    </div>
+                  </div>
+                  <a data-map-link href="https://www.google.com/maps/search/?api=1&query=The+Art+of+Living+Kothamangalam+Njyanakshetram+Varapetty+Kothamangalam+Kerala+686691" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-saffron-soft hover:bg-saffron text-saffron hover:text-white border border-saffron/25 text-xs font-extrabold transition-all whitespace-nowrap">
+                    <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                    <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+
+                <!-- Optional Special Note -->
+                <div id="hero-special-note" class="hidden items-start gap-2.5 p-3.5 rounded-2xl bg-amber-light/70 border border-amber-gold/30 text-xs font-bold text-navy">
+                  <i data-lucide="sparkles" class="w-4 h-4 text-saffron shrink-0 mt-0.5"></i>
+                  <span data-field="specialNote"></span>
+                </div>
+
+                <!-- Optional Donation Box (Hidden by default) -->
+                <div id="hero-donation-box" class="hidden items-center justify-between p-3.5 rounded-2xl bg-saffron-soft border border-saffron/25">
+                  <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron">
+                    <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                    <span>Contribution</span>
+                  </div>
+                  <span class="font-display font-extrabold text-base text-navy" data-field="donationText"></span>
+                </div>
+
+                <!-- Eligibility & Coordinators -->
+                <div class="pt-1 border-t border-navy/10 space-y-2.5">
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="font-bold text-navy/55 uppercase tracking-wider">Age Group</span>
+                    <span class="font-extrabold text-navy bg-navy/5 px-2.5 py-1 rounded-full" data-field="ageGroup">18 – 40 Years</span>
+                  </div>
+                  <div>
+                    <div class="text-[11px] font-bold text-navy/55 uppercase tracking-wider mb-2">Batch Coordinators</div>
+                    <div id="hero-contacts-list" class="flex flex-wrap gap-2"></div>
+                  </div>
+                </div>
+
+                <!-- Card Registration CTA -->
+                <div class="pt-1.5">
+                  <a id="card-reg-cta" href="https://aolt.in/1065446" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 py-3 px-4 rounded-2xl bg-navy hover:bg-navy-light text-white text-sm font-bold transition-all">
+                    <span id="card-reg-label">aolt.in/1065446</span>
+                    <svg viewBox="0 0 24 24" class="w-4 h-4 text-amber-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 3. WHY YLTP? + VISION, MISSION & IMPACT COUNTERS          -->
+    <!-- ========================================================= -->
+    <section id="about" class="py-16 sm:py-24 bg-white border-y border-navy/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+        <!-- Animated Number Ticker Impact Counters -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 reveal">
+          <div class="rounded-3xl bg-ivory border border-navy/8 p-5 sm:p-6 text-center shadow-sm hover:border-saffron/30 transition-all">
+            <div class="font-display text-3xl sm:text-4xl font-black text-saffron">
+              <span class="ticker" data-target="7">0</span> Days
+            </div>
+            <div class="text-xs sm:text-sm font-bold text-navy mt-1">Residential Immersive</div>
+            <p class="text-xs text-navy/60 mt-0.5">Unplug completely &amp; recharge</p>
+          </div>
+          <div class="rounded-3xl bg-ivory border border-navy/8 p-5 sm:p-6 text-center shadow-sm hover:border-saffron/30 transition-all">
+            <div class="font-display text-3xl sm:text-4xl font-black text-navy">
+              <span class="ticker" data-target="18">0</span>–<span class="ticker" data-target="40">0</span>
+            </div>
+            <div class="text-xs sm:text-sm font-bold text-navy mt-1">Age Welcome</div>
+            <p class="text-xs text-navy/60 mt-0.5">Students to working professionals</p>
+          </div>
+          <div class="rounded-3xl bg-ivory border border-navy/8 p-5 sm:p-6 text-center shadow-sm hover:border-saffron/30 transition-all">
+            <div class="font-display text-3xl sm:text-4xl font-black text-saffron">
+              <span class="ticker" data-target="100">0</span>%
+            </div>
+            <div class="text-xs sm:text-sm font-bold text-navy mt-1">Practical Shift</div>
+            <p class="text-xs text-navy/60 mt-0.5">Real-world confidence &amp; calm</p>
+          </div>
+          <div class="rounded-3xl bg-ivory border border-navy/8 p-5 sm:p-6 text-center shadow-sm hover:border-saffron/30 transition-all">
+            <div class="font-display text-3xl sm:text-4xl font-black text-navy">∞</div>
+            <div class="text-xs sm:text-sm font-bold text-navy mt-1">Lifelong Friendships</div>
+            <p class="text-xs text-navy/60 mt-0.5">Day 1 strangers → Day 7 family</p>
+          </div>
+        </div>
+
+        <!-- Problem-Solver Cards -->
+        <div class="space-y-8 reveal">
+          <div class="max-w-3xl">
+            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-saffron">
+              <i data-lucide="zap" class="w-4 h-4"></i> Real Talk — Why YLTP?
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-black text-navy mt-2">
+              Not another boring lecture. <span class="text-saffron">7 days that rewire how you show up.</span>
+            </h2>
+            <p class="text-navy/70 mt-3 text-base sm:text-lg">
+              Built around breathwork, guided meditation, high-energy team challenges, outdoor adventure, and community action—designed to break through what holds our generation back.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="group rounded-3xl p-6 bg-ivory border border-navy/8 hover:border-saffron/40 hover:-translate-y-1 transition-all shadow-sm">
+              <div class="w-12 h-12 rounded-2xl bg-saffron/10 text-saffron flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <i data-lucide="mic" class="w-6 h-6"></i>
+              </div>
+              <div class="text-xs font-bold uppercase tracking-wider text-saffron mb-1">Break Through</div>
+              <h3 class="font-display text-xl font-extrabold text-navy">Stage Fear</h3>
+              <p class="text-sm text-navy/70 mt-2 leading-relaxed">
+                Move from nervous hesitation to owning any room. Interactive team tasks and fearless speaking sessions unlock natural confidence.
+              </p>
+            </div>
+
+            <div class="group rounded-3xl p-6 bg-ivory border border-navy/8 hover:border-saffron/40 hover:-translate-y-1 transition-all shadow-sm">
+              <div class="w-12 h-12 rounded-2xl bg-amber-gold/15 text-amber-700 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <i data-lucide="brain" class="w-6 h-6"></i>
+              </div>
+              <div class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-1">Quiet the Loop</div>
+              <h3 class="font-display text-xl font-extrabold text-navy">Overthinking</h3>
+              <p class="text-sm text-navy/70 mt-2 leading-relaxed">
+                Powerful breathing techniques and guided meditation calm mental chatter fast, replacing late-night anxiety with crisp emotional clarity.
+              </p>
+            </div>
+
+            <div class="group rounded-3xl p-6 bg-ivory border border-navy/8 hover:border-saffron/40 hover:-translate-y-1 transition-all shadow-sm">
+              <div class="w-12 h-12 rounded-2xl bg-navy/10 text-navy flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <i data-lucide="crosshair" class="w-6 h-6"></i>
+              </div>
+              <div class="text-xs font-bold uppercase tracking-wider text-navy mb-1">Lock In</div>
+              <h3 class="font-display text-xl font-extrabold text-navy">Lack of Focus</h3>
+              <p class="text-sm text-navy/70 mt-2 leading-relaxed">
+                Unplug from constant digital noise and sharpen your attention span. Walk out with high physical vitality, discipline, and clear direction.
+              </p>
+            </div>
+
+            <div class="group rounded-3xl p-6 bg-ivory border border-navy/8 hover:border-saffron/40 hover:-translate-y-1 transition-all shadow-sm">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 text-emerald-700 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <i data-lucide="shield-check" class="w-6 h-6"></i>
+              </div>
+              <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">Rise Stronger</div>
+              <h3 class="font-display text-xl font-extrabold text-navy">Everyday Stress</h3>
+              <p class="text-sm text-navy/70 mt-2 leading-relaxed">
+                Experience joyful evening celebrations, outdoor challenges, and hands-on community action that transform burnout into grounded resilience.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vision & Mission Bento Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 reveal">
+          <div class="lg:col-span-6 rounded-3xl bg-navy text-white p-7 sm:p-9 relative overflow-hidden">
+            <div class="absolute -bottom-16 -right-16 w-56 h-56 rounded-full bg-saffron/20 blur-3xl"></div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-amber-gold text-xs font-bold uppercase tracking-wider mb-4">
+              <i data-lucide="sun" class="w-4 h-4"></i> Our Vision
+            </div>
+            <h3 class="font-display text-2xl sm:text-3xl font-extrabold leading-snug">
+              A stress-free, violence-free society led by awakened youth.
+            </h3>
+            <p class="text-white/80 text-sm sm:text-base mt-4 leading-relaxed">
+              Inspired by Gurudev Sri Sri Ravi Shankar and The Art of Living's global youth movement, YLTP Kerala envisions a generation of fearless, compassionate, and emotionally resilient young leaders who uplift themselves and the communities around them.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6 rounded-3xl bg-cream border border-amber-gold/30 p-7 sm:p-9 relative overflow-hidden">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-saffron/15 text-saffron text-xs font-bold uppercase tracking-wider mb-4">
+              <i data-lucide="compass" class="w-4 h-4"></i> Our Mission
+            </div>
+            <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-navy leading-snug">
+              Inner strength meets action, friendship, and social impact.
+            </h3>
+            <ul class="mt-4 space-y-2.5 text-sm sm:text-base text-navy/80">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-saffron shrink-0 mt-0.5"></i>
+                <span>Equip ages 18–40 with lifelong breathwork, yoga, and meditation practices.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-saffron shrink-0 mt-0.5"></i>
+                <span>Cultivate authentic leadership through teamwork, communication, and community service.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-saffron shrink-0 mt-0.5"></i>
+                <span>Build a warm pan-Kerala youth family where everyone belongs—even if you join solo.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 4. BATCH ARCHIVE & YLTP-ONLY VIDEO HUB                    -->
+    <!-- ========================================================= -->
+    <section id="gallery" class="py-16 sm:py-24 bg-ivory border-b border-navy/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+        <!-- Batch Archive Header -->
+        <div class="max-w-2xl reveal">
+          <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-saffron">
+            <i data-lucide="images" class="w-4 h-4"></i> Batch Memories &amp; Archives
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-navy mt-2">
+            Every YLTP Batch, Preserved Forever
+          </h2>
+          <p class="text-navy/70 mt-2 text-sm sm:text-base">
+            Tap any batch tile below to explore its Deeksha Day group photo, candid photo gallery, 1:30 highlight film, and participant stories.
+          </p>
+        </div>
+
+        <!-- Featured / Upcoming Batch Banner -->
+        <div id="featured-batch-slot" class="reveal"></div>
+
+        <!-- Separate Past Batch & Highlights Tiles Grid -->
+        <div id="batch-tiles-wrapper" class="hidden space-y-5 reveal">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="font-display text-xl sm:text-2xl font-extrabold text-navy">Past Kerala Batches &amp; Moments</h3>
+            <span id="batch-tiles-count" class="text-xs font-bold px-3 py-1 rounded-full bg-white border border-navy/10 text-navy/70"></span>
+          </div>
+          <div id="batch-tiles-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+
+        <!-- YLTP-Only Video Hub -->
+        <div id="videos" class="pt-6 space-y-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 reveal">
+            <div class="max-w-2xl">
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-saffron">
+                <i data-lucide="play-circle" class="w-4 h-4"></i> Watch &amp; Feel the Energy
+              </span>
+              <h2 class="font-display text-3xl sm:text-4xl font-black text-navy mt-2">
+                YLTP Stories, Trailers &amp; Shorts
+              </h2>
+              <p class="text-navy/70 mt-2 text-sm sm:text-base">
+                Fast-loading YLTP playback — 90-second official trailers, authentic participant voices, and youth reels from across Kerala.
+              </p>
+            </div>
+            <div id="yt-header-cta-slot" class="shrink-0"></div>
+          </div>
+
+          <!-- YLTP-Only Filter Pills -->
+          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 reveal">
+            <button type="button" data-vid-cat="all" onclick="filterVideos('all')" class="vid-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-navy text-white transition-all shrink-0">All Videos</button>
+            <button type="button" data-vid-cat="trailers" onclick="filterVideos('trailers')" class="vid-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white border border-navy/10 text-navy/75 hover:border-saffron transition-all shrink-0">1:30 Trailers</button>
+            <button type="button" data-vid-cat="experience" onclick="filterVideos('experience')" class="vid-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white border border-navy/10 text-navy/75 hover:border-saffron transition-all shrink-0">Experience Sharing</button>
+            <button type="button" data-vid-cat="shorts" onclick="filterVideos('shorts')" class="vid-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white border border-navy/10 text-navy/75 hover:border-saffron transition-all shrink-0">Youth Shorts / Reels</button>
+          </div>
+
+          <!-- Video Grid -->
+          <div id="video-hub-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal"></div>
+
+          <!-- Instagram Spotlight Strip -->
+          <div class="reveal rounded-3xl bg-gradient-to-r from-navy via-navy-light to-navy text-white p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 shadow-soft border border-navy/10">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-white p-2 flex items-center justify-center shrink-0 shadow-md">
+                <img src="./assets/insta.png" alt="Instagram" class="w-full h-full object-contain" onerror="this.outerHTML='<svg viewBox=\'0 0 24 24\' class=\'w-8 h-8 text-pink-600\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\'><rect x=\'2\' y=\'2\' width=\'20\' height=\'20\' rx=\'5\'/><circle cx=\'12\' cy=\'12\' r=\'4\'/><circle cx=\'17.5\' cy=\'6.5\' r=\'1\' fill=\'currentColor\'/></svg>'" />
+              </div>
+              <div>
+                <div class="text-xs font-extrabold uppercase tracking-wider text-amber-gold">Live Youth Community</div>
+                <h3 class="font-display text-xl sm:text-2xl font-extrabold">Follow the Journey on @yltpkerala_aol</h3>
+                <p class="text-xs sm:text-sm text-white/75 mt-0.5">Daily YLTP reels, participant stories, and Kerala batch updates straight from our youth volunteers.</p>
+              </div>
+            </div>
+            <a data-ig-link href="https://www.instagram.com/yltpkerala_aol?evlk=MTkzdGhqOTBwN2VnNw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="btn-shimmer inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-amber-500 via-pink-600 to-purple-600 text-white font-display font-bold text-sm shadow-lg shrink-0 w-full sm:w-auto">
+              <span>Follow @yltpkerala_aol</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 5. VENUE & TRAVEL (DIRECT GOOGLE MAPS DIRECTIONS)         -->
+    <!-- ========================================================= -->
+    <section id="venue" class="py-16 sm:py-24 bg-white border-b border-navy/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal rounded-3xl bg-ivory border border-navy/10 p-6 sm:p-10 shadow-soft space-y-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-7 space-y-3">
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-saffron">
+                <i data-lucide="map-pin" class="w-4 h-4"></i> Venue &amp; Travel
+              </span>
+              <h2 class="font-display text-2xl sm:text-4xl font-black text-navy leading-tight" data-field="venueFullName">
+                The Art of Living Kothamangalam Njyanakshetram (TOK)
+              </h2>
+              <p class="text-sm sm:text-base text-navy/75 leading-relaxed flex items-start gap-2">
+                <i data-lucide="navigation" class="w-4 h-4 text-saffron shrink-0 mt-1"></i>
+                <span data-field="venueAddress">The Art of Living Kothamangalam Njyanakshetram, Varapetty, Varapetty P.O., Kothamangalam, Kerala 686691</span>
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3">
+              <a data-map-link href="https://www.google.com/maps/search/?api=1&query=The+Art+of+Living+Kothamangalam+Njyanakshetram+Varapetty+Kothamangalam+Kerala+686691" target="_blank" rel="noopener noreferrer" class="btn-shimmer inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-saffron hover:bg-saffron-hover text-white font-display font-bold text-sm sm:text-base shadow-lg shadow-saffron/25 transition-all">
+                <svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                <span>Get Directions on Google Maps</span>
+                <svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <button id="copy-address-btn" type="button" onclick="copyVenueAddress()" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white hover:bg-cream border border-navy/15 text-navy font-bold text-sm transition-all">
+                <i data-lucide="copy" class="w-4 h-4 text-saffron"></i>
+                <span id="copy-address-label">Copy Address</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- How to Reach Quick Travel Chips -->
+          <div class="pt-6 border-t border-navy/10 space-y-3">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-navy/55 flex items-center gap-1.5">
+              <i data-lucide="compass" class="w-3.5 h-3.5 text-saffron"></i>
+              <span>How to Reach Kothamangalam TOK</span>
+            </div>
+            <div id="travel-chips-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-3.5"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 6. HONEST FIRST-TIMER FAQ (5 REASSURING QUESTIONS)        -->
+    <!-- ========================================================= -->
+    <section id="faq" class="py-16 sm:py-24 bg-ivory border-b border-navy/5">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-saffron">
+            <i data-lucide="help-circle" class="w-4 h-4"></i> Quick Answers
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-navy mt-2">
+            Frequently Asked Questions
+          </h2>
+          <p class="text-navy/70 mt-2 text-sm sm:text-base">
+            Joining your first YLTP? Here's everything you need to know before packing your bag.
+          </p>
+        </div>
+
+        <div id="faq-list" class="space-y-3 reveal"></div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 7. STAY CONNECTED — NEWSLETTER & WHATSAPP COMMUNITY       -->
+    <!-- ========================================================= -->
+    <section id="stay-connected" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-stretch reveal">
+
+          <!-- Left: Newsletter Subscription (Google Sheets Webhook) -->
+          <div class="lg:col-span-7 rounded-3xl bg-ivory border border-navy/10 p-6 sm:p-9 shadow-soft flex flex-col justify-between">
+            <div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-saffron">
+                <i data-lucide="mail" class="w-4 h-4"></i> Never Miss a Kerala Batch
+              </span>
+              <h2 class="font-display text-2xl sm:text-3xl font-black text-navy mt-2">
+                Subscribe to YLTP Kerala Updates
+              </h2>
+              <p class="text-navy/70 text-sm sm:text-base mt-2">
+                Get upcoming Kerala YLTP dates, early-bird seats, and youth batch announcements directly in your inbox.
+              </p>
+
+              <form id="newsletter-form" onsubmit="handleNewsletterSubmit(event)" class="mt-6 space-y-3.5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label for="nl-name" class="block text-xs font-bold text-navy/70 mb-1">Full Name *</label>
+                    <input id="nl-name" type="text" required placeholder="Your name" class="w-full px-4 py-3 rounded-xl bg-white border border-navy/15 focus:border-saffron focus:outline-none text-sm font-semibold text-navy" />
+                  </div>
+                  <div>
+                    <label for="nl-email" class="block text-xs font-bold text-navy/70 mb-1">Email Address *</label>
+                    <input id="nl-email" type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-white border border-navy/15 focus:border-saffron focus:outline-none text-sm font-semibold text-navy" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label for="nl-whatsapp" class="block text-xs font-bold text-navy/70 mb-1">WhatsApp Number (Optional)</label>
+                    <input id="nl-whatsapp" type="tel" placeholder="+91 98XXX XXXXX" class="w-full px-4 py-3 rounded-xl bg-white border border-navy/15 focus:border-saffron focus:outline-none text-sm font-semibold text-navy" />
+                  </div>
+                  <div>
+                    <label for="nl-district" class="block text-xs font-bold text-navy/70 mb-1">Kerala District / Region *</label>
+                    <select id="nl-district" required class="w-full px-4 py-3 rounded-xl bg-white border border-navy/15 focus:border-saffron focus:outline-none text-sm font-semibold text-navy">
+                      <option value="">Select your district</option>
+                      <option>Thiruvananthapuram</option>
+                      <option>Kollam</option>
+                      <option>Pathanamthitta</option>
+                      <option>Alappuzha</option>
+                      <option>Kottayam</option>
+                      <option>Idukki</option>
+                      <option>Ernakulam</option>
+                      <option>Thrissur</option>
+                      <option>Palakkad</option>
+                      <option>Malappuram</option>
+                      <option>Kozhikode</option>
+                      <option>Wayanad</option>
+                      <option>Kannur</option>
+                      <option>Kasaragod</option>
+                      <option>Outside Kerala / NRI</option>
+                    </select>
+                  </div>
+                </div>
+
+                <button id="nl-submit-btn" type="submit" class="btn-shimmer w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl bg-navy hover:bg-navy-light text-white font-display font-bold text-sm sm:text-base shadow-md transition-all">
+                  <i data-lucide="bell-ring" class="w-4 h-4 text-amber-gold"></i>
+                  <span id="nl-submit-label">Subscribe for Updates</span>
+                </button>
+
+                <div id="nl-success-msg" class="hidden p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm font-bold">
+                  ✓ You're on the list! We'll notify you as soon as new Kerala YLTP batches open.
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Right: WhatsApp Community & Social Hub -->
+          <div class="lg:col-span-5 rounded-3xl bg-navy text-white p-6 sm:p-9 shadow-soft flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-saffron/20 blur-3xl"></div>
+            <div class="relative z-10 space-y-5">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-amber-gold text-xs font-extrabold uppercase tracking-wider">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Instant Youth Alerts
+              </span>
+              <h3 class="font-display text-2xl sm:text-3xl font-black leading-tight">
+                Join YLTP Kerala WhatsApp Community
+              </h3>
+              <p class="text-sm text-white/75 leading-relaxed">
+                Fastest way to get Kothamangalam &amp; pan-Kerala YLTP batch announcements, seat openings, and youth alumni updates.
+              </p>
+
+              <button type="button" onclick="handleWhatsAppCommunityClick()" class="btn-shimmer w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-display font-bold text-sm sm:text-base shadow-lg shadow-emerald-950/30 transition-all">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                <span>Join WhatsApp Community</span>
+              </button>
+            </div>
+
+            <div class="relative z-10 pt-6 mt-6 border-t border-white/15 space-y-3">
+              <div class="text-[11px] font-extrabold uppercase tracking-widest text-white/60">Connect With @yltpkerala_aol</div>
+              <div id="social-cards-grid" class="grid grid-cols-3 gap-2.5"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- 8. FOOTER (ZERO ADMIN UI & OVERFLOW-SAFE)                 -->
+  <!-- ========================================================= -->
+  <footer class="bg-navy-dark text-white py-10 border-t border-white/10 w-full overflow-x-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+        <div class="flex items-center gap-3">
+          <div class="aol-logo-slot w-11 h-11 rounded-2xl bg-white p-1.5 flex items-center justify-center shrink-0"></div>
+          <div>
+            <div class="font-display font-extrabold text-base sm:text-lg text-white">YLTP Kerala — The Art of Living</div>
+            <p class="text-xs text-white/65">7 Days to Reset, Rise &amp; Lead. • Unplug to Level Up.</p>
+          </div>
+        </div>
+
+        <div id="footer-links-row" class="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs sm:text-sm font-semibold text-white/80"></div>
+      </div>
+
+      <div class="pt-5 border-t border-white/10 text-center text-xs text-white/55 space-y-1">
+        <p>Built as a youth community initiative for Youth Leadership Training Program (YLTP Kerala).</p>
+        <p class="text-amber-gold/85 font-semibold">Jai Gurudev!</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- BATCH EXPERIENCE ARCHIVE MODAL (DYNAMIC PER BATCH)        -->
+  <!-- ========================================================= -->
+  <div id="batch-modal" class="hidden fixed inset-0 z-[75] bg-navy-dark/85 backdrop-blur-md overflow-y-auto p-3 sm:p-6">
+    <div class="max-w-6xl mx-auto my-2 sm:my-6 bg-ivory rounded-3xl overflow-hidden shadow-2xl border border-white/15">
+
+      <!-- Ambient Blurred Backdrop (Sourced from Selected Batch Photos) + Framed Group Hero -->
+      <div class="relative bg-navy-dark text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-40 blur-[2px] scale-105 pointer-events-none overflow-hidden">
+          <div id="batch-modal-bg-row1" class="marquee-track gap-3 py-3"></div>
+          <div id="batch-modal-bg-row2" class="marquee-track-reverse gap-3 py-3"></div>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-navy-dark/75 via-navy-dark/70 to-navy-dark"></div>
+
+        <div class="relative z-10 px-5 pt-5 flex items-center justify-between gap-3">
+          <span id="batch-modal-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-gold text-navy text-xs font-extrabold uppercase tracking-wider">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span>Batch Archive</span>
+          </span>
+          <button type="button" onclick="closeBatchModal()" aria-label="Close Batch Modal" class="p-2.5 rounded-xl bg-white/15 hover:bg-saffron text-white transition-all shrink-0">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <div class="relative z-10 px-5 sm:px-10 pt-5 pb-10 text-center space-y-5">
+          <div>
+            <h3 id="batch-modal-title" class="font-display text-2xl sm:text-4xl font-black tracking-tight">Batch Title</h3>
+            <p id="batch-modal-venue" class="text-amber-gold font-semibold text-sm mt-1">YLTP Kerala</p>
+          </div>
+          <div class="max-w-3xl mx-auto rounded-3xl overflow-hidden border-4 border-white/85 shadow-2xl bg-navy">
+            <div id="batch-deeksha-hero" class="aspect-[16/9] w-full overflow-hidden"></div>
+            <div class="bg-white text-navy px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
+              <span class="flex items-center gap-1.5">
+                <i data-lucide="award" class="w-4 h-4 text-saffron shrink-0"></i>
+                <span id="batch-deeksha-caption">Deeksha Day Group Photo</span>
+              </span>
+              <span id="batch-deeksha-subcaption" class="text-navy/60">Day 1 Strangers → Day 7 Family</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Selected Batch Videos + Photo Gallery -->
+      <div class="p-5 sm:p-8 lg:p-10 space-y-10">
+        <div id="batch-modal-videos-slot"></div>
+
+        <div class="space-y-5 pt-4 border-t border-navy/10">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div>
+              <span id="batch-gallery-eyebrow" class="text-xs font-extrabold uppercase tracking-wider text-saffron">Batch Photo Gallery</span>
+              <h4 id="batch-gallery-heading" class="font-display text-xl sm:text-2xl font-black text-navy">Captured Moments</h4>
+            </div>
+            <span id="batch-gallery-hint" class="text-xs font-semibold text-navy/55">Tap any photo to view full size</span>
+          </div>
+
+          <div id="batch-day-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+          <div id="batch-photo-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- PHOTO LIGHTBOX MODAL (WITH PREV / NEXT CONTROLS)          -->
+  <!-- ========================================================= -->
+  <div id="lightbox-modal" onclick="closeLightbox()" class="hidden fixed inset-0 z-[90] bg-navy-dark/95 backdrop-blur-md flex items-center justify-center p-3 sm:p-6">
+    <div onclick="event.stopPropagation()" class="max-w-4xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl">
+      <div class="px-5 py-3.5 bg-navy text-white flex items-center justify-between gap-3">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <span id="lightbox-day" class="text-[11px] font-extrabold uppercase tracking-wider text-amber-gold">Moment</span>
+            <span id="lightbox-counter" class="text-[11px] font-bold text-white/55"></span>
+          </div>
+          <div id="lightbox-title" class="font-display font-bold text-base truncate">Moment Title</div>
+        </div>
+        <button type="button" onclick="closeLightbox()" aria-label="Close photo preview" class="p-2 rounded-xl bg-white/10 hover:bg-saffron text-white shrink-0">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="relative bg-navy-dark">
+        <div id="lightbox-artwork" class="aspect-[16/10] max-h-[70vh] w-full flex items-center justify-center overflow-hidden"></div>
+        <button id="lightbox-prev" type="button" onclick="stepLightbox(-1)" aria-label="Previous photo" class="hidden absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-navy/80 hover:bg-saffron text-white flex items-center justify-center shadow-lg transition-all">
+          <i data-lucide="chevron-left" class="w-5 h-5"></i>
+        </button>
+        <button id="lightbox-next" type="button" onclick="stepLightbox(1)" aria-label="Next photo" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-navy/80 hover:bg-saffron text-white flex items-center justify-center shadow-lg transition-all">
+          <i data-lucide="chevron-right" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="lightbox-caption" class="p-4 text-sm text-navy/80 font-medium"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- APPLICATION JAVASCRIPT                                    -->
+  <!-- ========================================================= -->
+  <script>
+    /* ===========================================================
+       1. DEFAULT CONFIG (AUTOMATICALLY MERGED WITH ./config.json)
+    =========================================================== */
+    const DEFAULT_CONFIG = {
+      title: 'Youth Leadership Training Program (YLTP)',
+      subtitle: '7-Day Residential Youth Experience',
+      dates: 'Dec 27, 2026 – Jan 3, 2027',
+      startIso: '2026-12-27T16:00:00+05:30',
+      endIso: '2027-01-03T18:00:00+05:30',
+      reportingTime: 'Dec 27, 4:00 PM',
+      venueShort: 'Kothamangalam TOK',
+      venueFullName: 'The Art of Living Kothamangalam Njyanakshetram (TOK)',
+      venueAddress: 'The Art of Living Kothamangalam Njyanakshetram, Varapetty, Varapetty P.O., Kothamangalam, Kerala 686691',
+      venueMapUrl: 'https://www.google.com/maps/search/?api=1&query=The+Art+of+Living+Kothamangalam+Njyanakshetram+Varapetty+Kothamangalam+Kerala+686691',
+      travelChips: [
+        { label: 'Nearest Bus Stand', value: 'Kothamangalam KSRTC', icon: 'bus' },
+        { label: 'Nearest Railway Station', value: 'Aluva / Ernakulam', icon: 'train-front' },
+        { label: 'Nearest Airport', value: "Cochin Int'l Airport (COK)", icon: 'plane' },
+      ],
+      ageGroup: '18 – 40 Years',
+      regLink: 'https://aolt.in/1065446',
+      regDisplay: 'aolt.in/1065446',
+      specialNote: '',
+      showDonation: false,
+      donationText: '',
+      coordinators: [
+        { name: 'Syam', phone: '' },
+        { name: 'Ayana', phone: '' },
+        { name: 'Devakrishnan', phone: '' },
+        { name: 'Harishma', phone: '' },
+      ],
+      social: {
+        instagramUrl: 'https://www.instagram.com/yltpkerala_aol?evlk=MTkzdGhqOTBwN2VnNw%3D%3D&utm_source=qr',
+        youtubeUrl: 'https://www.youtube.com/@yltpkerala_aol',
+        facebookUrl: 'https://www.facebook.com/profile.php?id=61597475754952',
+      },
+      whatsappCommunityUrl: '',
+      newsletterWebhookUrl: '',
+      videos: [
+        {
+          id: 'vid-trailer',
+          category: 'trailers',
+          title: 'YLTP Kerala — 1:30 Official Energy Trailer',
+          duration: '1:30',
+          location: 'Kothamangalam TOK',
+          ytId: '',
+          palette: ['#0B2545', '#F26B1D'],
+        },
+        {
+          id: 'vid-exp-1',
+          category: 'experience',
+          title: 'From Stage Fear to Leading a Team — Youth Voices',
+          duration: '1:45',
+          location: 'YLTP Kerala Alumni',
+          ytId: '',
+          palette: ['#1E3A8A', '#F59E0B'],
+        },
+        {
+          id: 'vid-short-1',
+          category: 'shorts',
+          title: 'Day 1 Strangers → Day 7 Family (YLTP Reel)',
+          duration: '0:32',
+          location: 'YLTP Kerala',
+          ytId: '',
+          palette: ['#0D3B2E', '#EAB308'],
+        },
+        {
+          id: 'vid-short-2',
+          category: 'shorts',
+          title: 'Overthinking & Lack of Focus? 7 Days Changes Everything',
+          duration: '0:42',
+          location: 'Kerala Youth',
+          ytId: '',
+          palette: ['#1E1B4B', '#F59E0B'],
+        },
+      ],
+      batches: [
+        {
+          id: 'dec-2026-jan-2027',
+          featured: true,
+          status: 'upcoming',
+          badge: 'Capturing Memories Soon',
+          subtitle: 'Deeksha Drop: Jan 3, 2027',
+          title: '2026 December 27 – 2027 January 03',
+          venue: 'Kothamangalam TOK',
+          description: "This batch's Deeksha Day group photo, 7-day candid photo gallery, 1:30 highlight film, and participant experience-sharing playlist go live right here as the program concludes on January 3.",
+          coverPhoto: '',
+          deekshaCaption: 'Deeksha Day Group Photo — January 3, 2027',
+          deekshaSubcaption: 'Day 1 Strangers → Day 7 Family',
+          colors: ['#0B2545', '#F26B1D'],
+          playlistUrl: '',
+          videos: [],
+          photos: [
+            { day: 'Day 1', title: 'Arrival & Icebreakers', caption: 'Checking in at Kothamangalam TOK at 4:00 PM — instant smiles and first friendships.', src: '', colors: ['#0B2545', '#F26B1D'] },
+            { day: 'Day 2', title: 'Morning Breath & Energy', caption: 'Sunrise yoga, energizers, and breaking mental barriers together.', src: '', colors: ['#D97706', '#F59E0B'] },
+            { day: 'Day 3', title: 'Fearless Speaking & Team Games', caption: 'High-energy outdoor teamwork challenges smashing stage fear.', src: '', colors: ['#0D3B2E', '#10B981'] },
+            { day: 'Day 4', title: 'Deep Silence & Inner Clarity', caption: 'Guided meditation sessions replacing overthinking with calm focus.', src: '', colors: ['#1E3A8A', '#3B82F6'] },
+            { day: 'Day 5', title: 'Grassroots Community Action', caption: 'Youth stepping out together to uplift local communities with joy.', src: '', colors: ['#9A3412', '#F59E0B'] },
+            { day: 'Day 6', title: 'Evening Music, Reflections & Celebration', caption: 'Unforgettable acoustic music, heartfelt sharing, and pure celebration.', src: '', colors: ['#312E81', '#EC4899'] },
+            { day: 'Day 7 • Deeksha', title: 'Deeksha Ceremony & New Beginnings', caption: 'Stepping out as confident, service-minded leaders for life.', src: '', colors: ['#0B2545', '#F59E0B'] },
+            { day: 'Day 7 • Deeksha', title: 'The Family Group Photo', caption: 'Day 1 strangers leaving as lifelong Kerala youth family.', src: '', colors: ['#B45309', '#F26B1D'] },
+          ],
+        },
+        {
+          id: 'june-2026-kothamangalam',
+          featured: false,
+          status: 'archived',
+          badge: 'Past Batch',
+          subtitle: '7-Day Residential Batch',
+          title: 'June 21 – 27, 2026',
+          venue: 'Kothamangalam TOK',
+          description: 'Unforgettable monsoon mornings, outdoor team challenges, and Deeksha celebrations at Kothamangalam Jnana Kshethram.',
+          coverPhoto: '',
+          deekshaCaption: 'Deeksha Day Group Photo — June 2026',
+          deekshaSubcaption: 'Kothamangalam TOK Family',
+          colors: ['#0D3B2E', '#F59E0B'],
+          playlistUrl: '',
+          videos: [],
+          photos: [
+            { day: 'Group', title: 'Deeksha Day Celebrations', caption: 'Add your real June 2026 photos inside assets/gallery/ and list them in config.json.', src: '', colors: ['#0D3B2E', '#10B981'] },
+            { day: 'Activities', title: 'Outdoor Team Challenges', caption: 'High-energy teamwork and leadership tasks.', src: '', colors: ['#0B2545', '#F26B1D'] },
+            { day: 'Moments', title: 'Evening Music & Bonding', caption: 'Laughter, reflections, and friendships built to last.', src: '', colors: ['#1E3A8A', '#F59E0B'] },
+          ],
+        },
+        {
+          id: 'past-kerala-highlights',
+          featured: false,
+          status: 'highlights',
+          badge: 'Pan-Kerala Highlights',
+          subtitle: 'Throwback Collection',
+          title: 'YLTP Kerala — Best Moments',
+          venue: 'Across Kerala',
+          description: 'A curated collection of favorite candid photos, laughter, and breakthrough clips from past YLTP Kerala batches.',
+          coverPhoto: '',
+          deekshaCaption: 'YLTP Kerala Youth Community',
+          deekshaSubcaption: '7 Days to Reset, Rise & Lead',
+          colors: ['#1E1B4B', '#F26B1D'],
+          playlistUrl: '',
+          videos: [],
+          photos: [
+            { day: 'Highlights', title: 'Candid Smiles & Laughter', caption: 'Upload past batch highlight shots to assets/gallery/highlights/ and link them in config.json.', src: '', colors: ['#1E1B4B', '#F26B1D'] },
+            { day: 'Highlights', title: 'Sunrise Yoga & Breathwork', caption: 'Starting every morning energized together.', src: '', colors: ['#B45309', '#F59E0B'] },
+            { day: 'Highlights', title: 'Lifelong Friendships', caption: 'From across all 14 districts of Kerala.', src: '', colors: ['#0B2545', '#10B981'] },
+          ],
+        },
+      ],
+    };
+
+    /* ===========================================================
+       2. FAQ DATA (5 REASSURING QUESTIONS — NO PHONE QUESTION)
+    =========================================================== */
+    const FAQ_ITEMS = [
+      {
+        q: 'Can I join alone without friends?',
+        a: 'Yes! Most participants join solo. From Day 1 icebreakers and team games, you naturally connect with participants from across Kerala and leave on Day 7 with a close-knit circle of friends.',
+      },
+      {
+        q: 'Is stay and food included?',
+        a: 'Yes. YLTP is a complete 7-day residential program—comfortable shared stay and freshly prepared, wholesome vegetarian meals are included throughout all 7 days.',
+      },
+      {
+        q: 'Do I need prior yoga or meditation experience?',
+        a: 'Not at all. Everything—from energizing morning yoga and breathing techniques to guided meditation—is taught step by step for complete beginners.',
+      },
+      {
+        q: 'Who can attend?',
+        a: 'Anyone aged 18 to 40 is welcome! Each batch brings together college students, fresh graduates, entrepreneurs, and working professionals from across Kerala and beyond.',
+      },
+      {
+        q: 'What should I pack for the 7 days?',
+        a: 'Pack comfortable clothes for yoga and outdoor team activities, sports shoes, a reusable water bottle, a notebook & pen, and your basic personal essentials.',
+      },
+    ];
+
+    /* Global Application State */
+    let siteConfig = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+    let activeVideoCategory = 'all';
+    let activeBatchId = null;
+    let activeBatchDay = 'All';
+    let currentFilteredPhotos = [];
+    let activeLightboxIndex = 0;
+
+    /* ===========================================================
+       3. LOAD EXTERNAL ./config.json
+    =========================================================== */
+    async function loadExternalConfig() {
+      try {
+        const res = await fetch('./config.json', { cache: 'no-store' });
+        if (!res.ok) return;
+        const remote = await res.json();
+        siteConfig = {
+          ...siteConfig,
+          ...remote,
+          social: { ...siteConfig.social, ...(remote.social || {}) },
+          coordinators: Array.isArray(remote.coordinators) && remote.coordinators.length ? remote.coordinators : siteConfig.coordinators,
+          travelChips: Array.isArray(remote.travelChips) && remote.travelChips.length ? remote.travelChips : siteConfig.travelChips,
+          videos: Array.isArray(remote.videos) && remote.videos.length ? remote.videos : siteConfig.videos,
+          batches: Array.isArray(remote.batches) && remote.batches.length ? remote.batches : siteConfig.batches,
+        };
+      } catch (err) {
+        // Gracefully uses DEFAULT_CONFIG when ./config.json is absent
+      }
+    }
+
+    /* ===========================================================
+       4. OFFICIAL ART OF LIVING LOGO (./assets/aol.png + SVG)
+    =========================================================== */
+    function getAOLVectorSVG() {
+      return `
+        <svg viewBox="0 0 120 88" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="The Art of Living">
+          <defs>
+            <linearGradient id="aolSunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#FDE047"/>
+              <stop offset="60%" stop-color="#F59E0B"/>
+              <stop offset="100%" stop-color="#EA580C"/>
+            </linearGradient>
+          </defs>
+          <g stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round">
+            <line x1="60" y1="6" x2="60" y2="16"/>
+            <line x1="42" y1="11" x2="47" y2="20"/>
+            <line x1="78" y1="11" x2="73" y2="20"/>
+            <line x1="29" y1="24" x2="37" y2="30"/>
+            <line x1="91" y1="24" x2="83" y2="30"/>
+            <line x1="23" y1="40" x2="32" y2="42"/>
+            <line x1="97" y1="40" x2="88" y2="42"/>
+          </g>
+          <path d="M36 52 A24 24 0 0 1 84 52 Z" fill="url(#aolSunGrad)"/>
+          <path d="M16 54 C22 41, 34 42, 38 52 C30 53, 22 56, 16 54 Z" fill="none" stroke="#0B2545" stroke-width="2.5"/>
+          <path d="M104 54 C98 41, 86 42, 82 52 C90 53, 98 56, 104 54 Z" fill="none" stroke="#0B2545" stroke-width="2.5"/>
+          <line x1="12" y1="58" x2="108" y2="58" stroke="#0B2545" stroke-width="2.6" stroke-linecap="round"/>
+          <text x="60" y="75" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="11.2" fill="#0B2545" letter-spacing="0.4">THE ART OF LIVING</text>
+        </svg>
+      `;
+    }
+
+    function renderLogoSlots() {
+      document.querySelectorAll('.aol-logo-slot').forEach((slot) => {
+        slot.innerHTML = `<img src="./assets/aol.png" alt="The Art of Living" class="w-full h-full object-contain" />`;
+        const img = slot.querySelector('img');
+        img.onerror = () => {
+          slot.innerHTML = getAOLVectorSVG();
+        };
+      });
+    }
+
+    /* ===========================================================
+       5. PERSONAL INVITE BANNER (?ref=Name)
+    =========================================================== */
+    function initRefBanner() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const ref = (params.get('ref') || '').trim();
+        if (ref) {
+          document.getElementById('ref-inviter-name').textContent = ref.slice(0, 32);
+          document.getElementById('ref-banner').classList.remove('hidden');
+        }
+      } catch (err) {}
+    }
+
+    function dismissRefBanner() {
+      document.getElementById('ref-banner')?.classList.add('hidden');
+    }
+
+    /* ===========================================================
+       6. AUTOMATED 4-STAGE REGISTRATION LIFECYCLE & COUNTDOWN
+    =========================================================== */
+    function updateLifecycleAndCountdown() {
+      const now = Date.now();
+      const startMs = new Date(siteConfig.startIso).getTime();
+      const endMs = new Date(siteConfig.endIso).getTime();
+
+      const headerBtn = document.getElementById('header-cta-btn');
+      const headerLbl = document.getElementById('header-cta-label');
+      const heroCta = document.getElementById('hero-primary-cta');
+      const heroLbl = document.getElementById('hero-primary-cta-label');
+      const heroIcon = document.getElementById('hero-primary-cta-icon');
+      const heroGalleryBtn = document.getElementById('hero-secondary-gallery-btn');
+      const cardBadge = document.getElementById('card-status-badge');
+      const cardReg = document.getElementById('card-reg-cta');
+      const cardRegLbl = document.getElementById('card-reg-label');
+      const cdWrap = document.getElementById('countdown-wrapper');
+      const stageBanner = document.getElementById('lifecycle-stage-banner');
+      const stageText = document.getElementById('lifecycle-stage-text');
+
+      if (now < startMs) {
+        /* Stage 1: Open for Registration */
+        cdWrap.classList.remove('hidden');
+        stageBanner.classList.add('hidden');
+        heroGalleryBtn.classList.add('hidden');
+        heroGalleryBtn.classList.remove('inline-flex');
+        if (heroIcon) heroIcon.classList.remove('hidden');
+
+        const diff = startMs - now;
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff / 3600000) % 24);
+        const m = Math.floor((diff / 60000) % 60);
+        const s = Math.floor((diff / 1000) % 60);
+
+        document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+        document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
+        document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
+        document.getElementById('cd-secs').textContent = String(s).padStart(2, '0');
+
+        headerBtn.href = siteConfig.regLink;
+        headerBtn.target = '_blank';
+        headerLbl.textContent = 'Register Now';
+
+        heroCta.href = siteConfig.regLink;
+        heroCta.target = '_blank';
+        heroLbl.textContent = 'Register Now';
+
+        cardReg.href = siteConfig.regLink;
+        cardReg.target = '_blank';
+        cardRegLbl.textContent = siteConfig.regDisplay || cleanShortLink(siteConfig.regLink);
+      } else if (now >= startMs && now <= endMs) {
+        /* Stage 2: Live Now */
+        const dayNum = Math.min(7, Math.max(1, Math.floor((now - startMs) / 86400000) + 1));
+        cdWrap.classList.add('hidden');
+        stageBanner.classList.remove('hidden');
+        stageText.textContent = `Live Now at ${siteConfig.venueShort} • Day ${dayNum} of 7`;
+        heroGalleryBtn.classList.add('hidden');
+        heroGalleryBtn.classList.remove('inline-flex');
+        if (heroIcon) heroIcon.classList.add('hidden');
+
+        headerBtn.href = '#stay-connected';
+        headerBtn.removeAttribute('target');
+        headerLbl.textContent = 'Join Waitlist';
+
+        heroCta.href = '#stay-connected';
+        heroCta.removeAttribute('target');
+        heroLbl.textContent = 'Join Next Batch Waitlist';
+
+        cardBadge.innerHTML = `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49"/><path d="M7.76 16.24a6 6 0 0 1 0-8.49"/></svg><span>Live • Day ${dayNum} of 7</span>`;
+        cardReg.href = '#stay-connected';
+        cardReg.removeAttribute('target');
+        cardRegLbl.textContent = 'Join Next Batch Waitlist';
+      } else {
+        /* Stage 3: Completed */
+        cdWrap.classList.add('hidden');
+        stageBanner.classList.remove('hidden');
+        stageText.textContent = `${siteConfig.dates.replace(/,\s*202\d/g, '')} Batch Completed`;
+        heroGalleryBtn.classList.remove('hidden');
+        heroGalleryBtn.classList.add('inline-flex');
+        if (heroIcon) heroIcon.classList.add('hidden');
+
+        headerBtn.href = '#stay-connected';
+        headerBtn.removeAttribute('target');
+        headerLbl.textContent = 'Get Notified';
+
+        heroCta.href = '#stay-connected';
+        heroCta.removeAttribute('target');
+        heroLbl.textContent = 'Get Notified for Next Kerala YLTP';
+
+        cardBadge.innerHTML = `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Batch Completed</span>`;
+        cardReg.href = '#stay-connected';
+        cardReg.removeAttribute('target');
+        cardRegLbl.textContent = 'Get Notified for Next YLTP';
+      }
+    }
+
+    /* ===========================================================
+       7. DOM RENDERERS (CONTACTS, TRAVEL CHIPS, FAQ, SOCIALS)
+    =========================================================== */
+    function escapeHTML(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function cleanShortLink(url) {
+      return String(url || '').replace(/^https?:\/\//i, '').replace(/\/$/, '');
+    }
+
+    async function copyTextSafe(text) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (err) {}
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand('copy');
+        ta.remove();
+        return ok;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    async function copyVenueAddress() {
+      const ok = await copyTextSafe(siteConfig.venueAddress);
+      const lbl = document.getElementById('copy-address-label');
+      const btn = document.getElementById('copy-address-btn');
+      if (ok && lbl && btn) {
+        lbl.textContent = '✓ Address Copied!';
+        btn.classList.add('border-emerald-500', 'text-emerald-700', 'bg-emerald-50');
+        showToast('Venue address copied to clipboard!', 'success');
+        setTimeout(() => {
+          lbl.textContent = 'Copy Address';
+          btn.classList.remove('border-emerald-500', 'text-emerald-700', 'bg-emerald-50');
+        }, 2500);
+      } else {
+        showToast('Could not copy address — please try again.', 'error');
+      }
+    }
+
+    function applyConfigToDOM() {
+      ['title', 'subtitle', 'dates', 'reportingTime', 'venueShort', 'venueFullName', 'venueAddress', 'ageGroup', 'specialNote'].forEach((key) => {
+        document.querySelectorAll(`[data-field="${key}"]`).forEach((el) => {
+          el.textContent = siteConfig[key] || '';
+        });
+      });
+
+      document.querySelectorAll('[data-reg-link]').forEach(el => el.setAttribute('href', siteConfig.regLink));
+      document.querySelectorAll('[data-map-link]').forEach(el => el.setAttribute('href', siteConfig.venueMapUrl));
+      document.querySelectorAll('[data-ig-link]').forEach(el => el.setAttribute('href', siteConfig.social.instagramUrl));
+
+      // Optional Special Note
+      const noteEl = document.getElementById('hero-special-note');
+      if (noteEl) {
+        const hasNote = Boolean(siteConfig.specialNote && siteConfig.specialNote.trim());
+        noteEl.classList.toggle('hidden', !hasNote);
+        noteEl.classList.toggle('flex', hasNote);
+      }
+
+      // Optional Donation (hidden by default)
+      const donEl = document.getElementById('hero-donation-box');
+      if (donEl) {
+        const showDon = Boolean(siteConfig.showDonation && siteConfig.donationText);
+        donEl.classList.toggle('hidden', !showDon);
+        donEl.classList.toggle('flex', showDon);
+        const val = donEl.querySelector('[data-field="donationText"]');
+        if (val) val.textContent = siteConfig.donationText || '';
+      }
+
+      // Coordinators: 1-tap Call/WhatsApp pills when phones provided, clean name badges when blank
+      const contactsWrap = document.getElementById('hero-contacts-list');
+      if (contactsWrap) {
+        const waGreeting = `Hi, I would like details about the ${siteConfig.dates} YLTP Kerala batch.`;
+        contactsWrap.innerHTML = (siteConfig.coordinators || []).map((c) => {
+          const hasPhone = Boolean(c.phone && c.phone.trim() && !/X{3,}/i.test(c.phone));
+          if (hasPhone) {
+            const digits = c.phone.replace(/[^\d+]/g, '');
+            const waDigits = digits.replace(/^\+/, '');
+            return `
+              <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl bg-ivory border border-navy/10 text-xs font-bold text-navy">
+                <span>${escapeHTML(c.name)}</span>
+                <a href="tel:${digits}" title="Call ${escapeHTML(c.name)}" aria-label="Call ${escapeHTML(c.name)}" class="p-1.5 rounded-lg bg-navy/10 text-navy hover:bg-navy hover:text-white transition-colors inline-flex items-center justify-center">
+                  <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </a>
+                <a href="https://wa.me/${waDigits}?text=${encodeURIComponent(waGreeting)}" target="_blank" rel="noopener noreferrer" title="WhatsApp ${escapeHTML(c.name)}" aria-label="WhatsApp ${escapeHTML(c.name)}" class="p-1.5 rounded-lg bg-emerald-500/15 text-emerald-700 hover:bg-emerald-600 hover:text-white transition-colors inline-flex items-center justify-center">
+                  <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                </a>
+              </div>
+            `;
+          }
+          return `
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-ivory border border-navy/10 text-xs font-bold text-navy">
+              <span class="w-1.5 h-1.5 rounded-full bg-saffron"></span>
+              <span>${escapeHTML(c.name)}</span>
+            </span>
+          `;
+        }).join('');
+      }
+
+      // Travel Chips
+      const travelWrap = document.getElementById('travel-chips-grid');
+      if (travelWrap) {
+        travelWrap.innerHTML = (siteConfig.travelChips || []).map((chip) => `
+          <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-white border border-navy/10">
+            <div class="w-10 h-10 rounded-xl bg-saffron/10 text-saffron flex items-center justify-center shrink-0">
+              <i data-lucide="${escapeHTML(chip.icon || 'map-pin')}" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-navy/55">${escapeHTML(chip.label)}</div>
+              <div class="text-sm font-extrabold text-navy truncate">${escapeHTML(chip.value)}</div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      renderSocialUI();
+      renderLogoSlots();
+      renderFAQ();
+      updateLifecycleAndCountdown();
+      renderBatchTiles();
+      renderVideoHub();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderSocialUI() {
+      const igUrl = siteConfig.social.instagramUrl || 'https://www.instagram.com/yltpkerala_aol?evlk=MTkzdGhqOTBwN2VnNw%3D%3D&utm_source=qr';
+      const ytUrl = (siteConfig.social.youtubeUrl || 'https://www.youtube.com/@yltpkerala_aol').trim();
+      const fbUrl = (siteConfig.social.facebookUrl || 'https://www.facebook.com/profile.php?id=61597475754952').trim();
+
+      const socialGrid = document.getElementById('social-cards-grid');
+      if (socialGrid) {
+        socialGrid.innerHTML = `
+          <a href="${escapeHTML(igUrl)}" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl bg-white/10 hover:bg-white/20 transition-all text-xs font-bold">
+            <img src="./assets/insta.png" alt="Instagram" class="w-6 h-6 object-contain" onerror="this.outerHTML='<svg viewBox=\\'0 0 24 24\\' class=\\'w-5 h-5 text-pink-400\\' fill=\\'none\\' stroke=\\'currentColor\\' stroke-width=\\'2\\'><rect x=\\'2\\' y=\\'2\\' width=\\'20\\' height=\\'20\\' rx=\\'5\\'/><circle cx=\\'12\\' cy=\\'12\\' r=\\'4\\'/></svg>'" />
+            <span>Instagram</span>
+          </a>
+          <a href="${escapeHTML(ytUrl)}" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl bg-white/10 hover:bg-red-600/80 transition-all text-xs font-bold">
+            <img src="./assets/yt.png" alt="YouTube" class="w-7 h-5 object-contain" onerror="this.outerHTML='<svg viewBox=\\'0 0 24 24\\' class=\\'w-5 h-5 text-red-400\\' fill=\\'currentColor\\'><path d=\\'M23 7s-.2-1.7-1-2.4c-.9-1-1.9-1-2.4-1C16.2 3.3 12 3.3 12 3.3h0s-4.2 0-7.6.3c-.5 0-1.5 0-2.4 1C1.2 5.3 1 7 1 7S.8 8.9.8 10.8v1.8C.8 14.5 1 16.4 1 16.4s.2 1.7 1 2.4c.9 1 2.1.9 2.6 1 1.9.2 7.4.3 7.4.3s4.2 0 7.6-.3c.5 0 1.5 0 2.4-1 .8-.7 1-2.4 1-2.4s.2-1.9.2-3.8v-1.8C23.2 8.9 23 7 23 7zM9.7 14.6V8.5l5.8 3.1-5.8 3z\\'/></svg>'" />
+            <span>YouTube</span>
+          </a>
+          <a href="${escapeHTML(fbUrl)}" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl bg-white/10 hover:bg-blue-600/80 transition-all text-xs font-bold">
+            <img src="./assets/fb.png" alt="Facebook" class="w-6 h-6 object-contain" onerror="this.outerHTML='<svg viewBox=\\'0 0 24 24\\' class=\\'w-5 h-5 text-blue-400\\' fill=\\'currentColor\\'><path d=\\'M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z\\'/></svg>'" />
+            <span>Facebook</span>
+          </a>
+        `;
+      }
+
+      const ytHeader = document.getElementById('yt-header-cta-slot');
+      if (ytHeader) {
+        ytHeader.innerHTML = `<a href="${escapeHTML(ytUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-red-600 hover:bg-red-700 text-white text-xs sm:text-sm font-bold shadow-md transition-all"><i data-lucide="play" class="w-4 h-4 fill-current"></i><span>Subscribe @yltpkerala_aol</span></a>`;
+      }
+
+      const footerRow = document.getElementById('footer-links-row');
+      if (footerRow) {
+        footerRow.innerHTML = `
+          <a href="https://www.artofliving.org" target="_blank" rel="noopener noreferrer" class="hover:text-amber-gold transition-colors">artofliving.org</a>
+          <span class="text-white/25">•</span>
+          <a href="${escapeHTML(igUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-amber-gold transition-colors">Instagram</a>
+          <span class="text-white/25">•</span>
+          <a href="${escapeHTML(ytUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-amber-gold transition-colors">YouTube</a>
+          <span class="text-white/25">•</span>
+          <a href="${escapeHTML(fbUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-amber-gold transition-colors">Facebook</a>
+        `;
+      }
+    }
+
+    function renderFAQ() {
+      const wrap = document.getElementById('faq-list');
+      if (!wrap) return;
+      wrap.innerHTML = FAQ_ITEMS.map((item, idx) => `
+        <div class="rounded-2xl bg-white border border-navy/10 overflow-hidden transition-all shadow-sm">
+          <button type="button" onclick="toggleFAQ(${idx})" class="w-full px-5 py-4 flex items-center justify-between gap-3 text-left font-display font-bold text-base text-navy hover:text-saffron transition-colors">
+            <span>${escapeHTML(item.q)}</span>
+            <i id="faq-icon-${idx}" data-lucide="chevron-down" class="w-5 h-5 text-saffron shrink-0 transition-transform duration-200"></i>
+          </button>
+          <div id="faq-ans-${idx}" class="hidden px-5 pb-4 text-sm text-navy/75 leading-relaxed border-t border-navy/5 pt-3">
+            ${escapeHTML(item.a)}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleFAQ(idx) {
+      const ans = document.getElementById(`faq-ans-${idx}`);
+      const icon = document.getElementById(`faq-icon-${idx}`);
+      if (!ans) return;
+      const isOpen = !ans.classList.contains('hidden');
+      ans.classList.toggle('hidden', isOpen);
+      if (icon) icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+    }
+
+    /* ===========================================================
+       8. DYNAMIC MULTI-BATCH TILES, MODAL & YLTP VIDEO HUB
+    =========================================================== */
+    function generateMomentArtworkSVG(title, subtitle, c1, c2, isDeeksha = false, badgeLabel = 'YLTP KERALA') {
+      const gid = 'g' + Math.random().toString(36).slice(2, 8);
+      return `
+        <svg viewBox="0 0 800 500" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="${gid}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="${c1 || '#0B2545'}"/>
+              <stop offset="100%" stop-color="${c2 || '#F26B1D'}"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="500" fill="url(#${gid})"/>
+          <circle cx="640" cy="120" r="160" fill="rgba(255,255,255,0.12)"/>
+          <circle cx="140" cy="410" r="190" fill="rgba(255,255,255,0.08)"/>
+          ${isDeeksha ? `
+            <g fill="rgba(255,255,255,0.22)">
+              ${[140, 215, 290, 365, 440, 515, 590, 665].map((cx, i) => `
+                <circle cx="${cx}" cy="${290 - (i % 2) * 18}" r="22"/>
+                <path d="M${cx - 28} 410 Q${cx} 315 ${cx + 28} 410 Z"/>
+              `).join('')}
+            </g>
+            <rect x="210" y="75" width="380" height="44" rx="22" fill="rgba(245,158,11,0.92)"/>
+            <text x="400" y="103" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="900" font-size="18" fill="#0B2545">${escapeHTML(badgeLabel).toUpperCase()}</text>
+          ` : `
+            <path d="M0 390 Q260 310 520 370 T800 340 L800 500 L0 500 Z" fill="rgba(6,23,44,0.28)"/>
+          `}
+          <text x="44" y="${isDeeksha ? 195 : 225}" font-family="Outfit, sans-serif" font-weight="900" font-size="${isDeeksha ? 40 : 34}" fill="#FFFFFF">${escapeHTML(title)}</text>
+          <text x="44" y="${isDeeksha ? 238 : 268}" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="20" fill="rgba(255,255,255,0.88)">${escapeHTML(subtitle)}</text>
+        </svg>
+      `;
+    }
+
+    function handleMediaImgError(imgEl) {
+      if (!imgEl || !imgEl.parentElement) return;
+      imgEl.parentElement.innerHTML = generateMomentArtworkSVG(
+        imgEl.dataset.fbTitle || 'YLTP Kerala',
+        imgEl.dataset.fbSubtitle || '',
+        imgEl.dataset.fbC1 || '#0B2545',
+        imgEl.dataset.fbC2 || '#F26B1D',
+        imgEl.dataset.fbDeeksha === 'true',
+        imgEl.dataset.fbBadge || 'YLTP KERALA'
+      );
+    }
+
+    function renderMediaImageOrSVG(src, alt, title, subtitle, colors, isDeeksha = false, badgeLabel = 'YLTP KERALA', fitClass = 'object-cover') {
+      const c1 = (colors && colors[0]) || '#0B2545';
+      const c2 = (colors && colors[1]) || '#F26B1D';
+      if (src && src.trim()) {
+        return `<img src="${escapeHTML(src.trim())}" alt="${escapeHTML(alt || title)}" loading="lazy" class="w-full h-full ${fitClass}" data-fb-title="${escapeHTML(title)}" data-fb-subtitle="${escapeHTML(subtitle)}" data-fb-c1="${escapeHTML(c1)}" data-fb-c2="${escapeHTML(c2)}" data-fb-deeksha="${isDeeksha ? 'true' : 'false'}" data-fb-badge="${escapeHTML(badgeLabel)}" onerror="handleMediaImgError(this)" />`;
+      }
+      return generateMomentArtworkSVG(title, subtitle, c1, c2, isDeeksha, badgeLabel);
+    }
+
+    function getBatchMediaSummary(batch) {
+      const photos = Array.isArray(batch.photos) ? batch.photos : [];
+      const videos = Array.isArray(batch.videos) ? batch.videos : [];
+      const realPhotos = photos.filter(p => p.src && p.src.trim()).length;
+      const realVideos = videos.filter(v => v.ytId && /^[a-zA-Z0-9_-]{11}$/.test(v.ytId.trim())).length;
+      if (realPhotos || realVideos) {
+        const parts = [];
+        if (realPhotos) parts.push(`${realPhotos} Photo${realPhotos > 1 ? 's' : ''}`);
+        if (realVideos) parts.push(`${realVideos} Video${realVideos > 1 ? 's' : ''}`);
+        return parts.join(' • ');
+      }
+      return batch.status === 'upcoming' ? 'Playlist + 7-Day Gallery' : 'Photos & Videos';
+    }
+
+    function buildMarqueeTilesForBatch(batch) {
+      const items = (Array.isArray(batch.photos) && batch.photos.length) ? batch.photos : DEFAULT_CONFIG.batches[0].photos;
+      const doubled = [...items, ...items];
+      return doubled.map((it) => `
+        <div class="w-48 h-32 rounded-2xl overflow-hidden shrink-0 border border-white/15">
+          ${renderMediaImageOrSVG(it.src, it.title, it.day || 'Moment', it.title, it.colors || batch.colors)}
+        </div>
+      `).join('');
+    }
+
+    function renderBatchTiles() {
+      const batches = Array.isArray(siteConfig.batches) && siteConfig.batches.length ? siteConfig.batches : DEFAULT_CONFIG.batches;
+      const featuredSlot = document.getElementById('featured-batch-slot');
+      const tilesWrap = document.getElementById('batch-tiles-wrapper');
+      const tilesGrid = document.getElementById('batch-tiles-grid');
+      const tilesCount = document.getElementById('batch-tiles-count');
+
+      const featured = batches.find(b => b.featured) || batches[0];
+      const others = batches.filter(b => b.id !== featured.id);
+
+      // 1. Render Featured Batch Banner
+      if (featuredSlot && featured) {
+        const isUpcoming = featured.status === 'upcoming';
+        const thumbHTML = renderMediaImageOrSVG(
+          featured.coverPhoto,
+          featured.title,
+          'YLTP Kerala Family',
+          `${featured.venue} • ${featured.title}`,
+          featured.colors,
+          true,
+          featured.subtitle || featured.badge || 'YLTP KERALA'
+        );
+        featuredSlot.innerHTML = `
+          <div class="relative rounded-3xl overflow-hidden bg-navy text-white shadow-soft border border-navy/10">
+            <div class="absolute inset-0 opacity-25 pointer-events-none overflow-hidden">
+              <div class="marquee-track gap-4 py-6">${buildMarqueeTilesForBatch(featured)}</div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-navy/70"></div>
+
+            <div class="relative z-10 p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-7 space-y-4">
+                <div class="inline-flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-gold text-navy text-xs font-extrabold uppercase tracking-wider">
+                    <i data-lucide="camera" class="w-3.5 h-3.5"></i> ${escapeHTML(featured.badge || 'Featured Batch')}
+                  </span>
+                  ${featured.subtitle ? `<span class="px-3 py-1 rounded-full bg-white/10 text-white/90 text-xs font-bold">${escapeHTML(featured.subtitle)}</span>` : ''}
+                </div>
+
+                <h3 class="font-display text-2xl sm:text-4xl font-black leading-tight">${escapeHTML(featured.title)}</h3>
+                <p class="text-amber-gold font-semibold text-sm sm:text-base flex items-center gap-2">
+                  <i data-lucide="map-pin" class="w-4 h-4"></i>
+                  <span>${escapeHTML(featured.venue)}</span>
+                </p>
+                <p class="text-white/75 text-sm sm:text-base max-w-xl leading-relaxed">${escapeHTML(featured.description)}</p>
+
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                  <button type="button" onclick="openBatchModal('${escapeHTML(featured.id)}')" class="btn-shimmer inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-saffron hover:bg-saffron-hover text-white font-display font-bold text-sm shadow-lg shadow-saffron/30 transition-all">
+                    <i data-lucide="eye" class="w-4 h-4"></i>
+                    <span>${isUpcoming ? 'Open Batch Preview' : 'View Photos & Videos'}</span>
+                  </button>
+                  ${isUpcoming ? `
+                    <a href="${escapeHTML(siteConfig.regLink)}" target="_blank" rel="noopener noreferrer" data-reg-link class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/15 transition-all">
+                      <span>Be in This Group Photo</span>
+                      <i data-lucide="arrow-up-right" class="w-4 h-4 text-amber-gold"></i>
+                    </a>
+                  ` : ''}
+                </div>
+              </div>
+
+              <div class="lg:col-span-5">
+                <div onclick="openBatchModal('${escapeHTML(featured.id)}')" class="cursor-pointer group relative rounded-2xl overflow-hidden border-2 border-white/20 bg-navy-dark shadow-2xl transition-transform hover:scale-[1.02]">
+                  <div class="aspect-[16/10] w-full overflow-hidden">${thumbHTML}</div>
+                  <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/90 via-transparent to-transparent flex flex-col justify-end p-4">
+                    <div class="flex items-center justify-between text-xs font-bold text-white">
+                      <span class="flex items-center gap-1.5"><i data-lucide="play-circle" class="w-4 h-4 text-amber-gold"></i> ${escapeHTML(getBatchMediaSummary(featured))}</span>
+                      <span class="px-2 py-0.5 rounded-md bg-white/15 backdrop-blur-sm group-hover:bg-saffron transition-colors">Open →</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // 2. Render Separate Past Batch / Highlights Tiles Grid
+      if (tilesWrap && tilesGrid) {
+        if (!others.length) {
+          tilesWrap.classList.add('hidden');
+        } else {
+          tilesWrap.classList.remove('hidden');
+          if (tilesCount) tilesCount.textContent = `${others.length} Batch Tile${others.length > 1 ? 's' : ''}`;
+          tilesGrid.innerHTML = others.map((b) => {
+            const coverHTML = renderMediaImageOrSVG(
+              b.coverPhoto,
+              b.title,
+              b.title,
+              b.venue,
+              b.colors,
+              true,
+              b.badge || 'YLTP KERALA'
+            );
+            return `
+              <div onclick="openBatchModal('${escapeHTML(b.id)}')" class="cursor-pointer group rounded-3xl bg-white border border-navy/10 overflow-hidden shadow-sm hover:shadow-soft hover:-translate-y-1 transition-all flex flex-col">
+                <div class="aspect-[16/10] w-full relative bg-navy-dark overflow-hidden">
+                  ${coverHTML}
+                  <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-navy-dark/15 to-transparent"></div>
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-amber-gold text-navy text-[10px] font-extrabold uppercase tracking-wider shadow-sm">${escapeHTML(b.badge || 'Batch Archive')}</span>
+                  <span class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[11px] font-bold text-white">
+                    <span class="flex items-center gap-1 truncate"><i data-lucide="images" class="w-3.5 h-3.5 text-amber-gold shrink-0"></i> ${escapeHTML(getBatchMediaSummary(b))}</span>
+                    <span class="px-2 py-0.5 rounded-md bg-white/20 backdrop-blur-sm group-hover:bg-saffron transition-colors shrink-0">View →</span>
+                  </span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
+                  <div>
+                    <h4 class="font-display font-extrabold text-lg text-navy group-hover:text-saffron transition-colors leading-snug">${escapeHTML(b.title)}</h4>
+                    <div class="text-xs font-bold text-navy/60 mt-1 flex items-center gap-1.5">
+                      <i data-lucide="map-pin" class="w-3.5 h-3.5 text-saffron shrink-0"></i>
+                      <span>${escapeHTML(b.venue)}</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-navy/70 mt-2 line-clamp-2 leading-relaxed">${escapeHTML(b.description)}</p>
+                  </div>
+                  <div class="pt-3 border-t border-navy/5 flex items-center justify-between text-xs font-extrabold text-navy">
+                    <span>Open Photos &amp; Videos</span>
+                    <span class="text-saffron group-hover:translate-x-1 transition-transform">→</span>
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join('');
+        }
+      }
+    }
+
+    function getBatchById(batchId) {
+      const batches = Array.isArray(siteConfig.batches) && siteConfig.batches.length ? siteConfig.batches : DEFAULT_CONFIG.batches;
+      return batches.find(b => b.id === batchId) || batches.find(b => b.featured) || batches[0];
+    }
+
+    function openBatchModal(batchId) {
+      const batch = getBatchById(batchId);
+      if (!batch) return;
+      activeBatchId = batch.id;
+      activeBatchDay = 'All';
+
+      const marqueeHTML = buildMarqueeTilesForBatch(batch);
+      document.getElementById('batch-modal-bg-row1').innerHTML = marqueeHTML;
+      document.getElementById('batch-modal-bg-row2').innerHTML = marqueeHTML;
+
+      document.getElementById('batch-modal-badge').innerHTML = `<i data-lucide="sparkles" class="w-3.5 h-3.5"></i><span>${escapeHTML(batch.badge || 'Batch Archive')}</span>`;
+      document.getElementById('batch-modal-title').textContent = batch.title;
+      document.getElementById('batch-modal-venue').textContent = `${batch.venue} • YLTP Kerala`;
+      document.getElementById('batch-deeksha-caption').textContent = batch.deekshaCaption || `${batch.title} — Group Photo`;
+      document.getElementById('batch-deeksha-subcaption').textContent = batch.deekshaSubcaption || 'Day 1 Strangers → Day 7 Family';
+
+      document.getElementById('batch-deeksha-hero').innerHTML = renderMediaImageOrSVG(
+        batch.coverPhoto,
+        batch.deekshaCaption || batch.title,
+        batch.title,
+        `${batch.venue} • YLTP Kerala`,
+        batch.colors,
+        true,
+        batch.subtitle || batch.badge || 'YLTP KERALA'
+      );
+
+      renderBatchModalVideos(batch);
+      renderBatchDayTabs(batch);
+      renderBatchPhotoGrid(batch);
+
+      document.getElementById('batch-modal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderBatchModalVideos(batch) {
+      const slot = document.getElementById('batch-modal-videos-slot');
+      if (!slot) return;
+      const videos = Array.isArray(batch.videos) ? batch.videos : [];
+      const liveVideos = videos.filter(v => v.ytId && /^[a-zA-Z0-9_-]{11}$/.test(v.ytId.trim()));
+
+      if (liveVideos.length) {
+        slot.innerHTML = `
+          <div class="space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-saffron">Batch Videos &amp; Experience Sharing</span>
+                <h4 class="font-display text-xl sm:text-2xl font-black text-navy">Watch ${escapeHTML(batch.title)}</h4>
+              </div>
+              ${batch.playlistUrl ? `
+                <a href="${escapeHTML(batch.playlistUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-red-600 hover:bg-red-700 text-white text-xs font-bold transition-all self-start sm:self-auto">
+                  <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+                  <span>Full YouTube Playlist</span>
+                </a>
+              ` : ''}
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${liveVideos.map((v) => `
+                <div class="rounded-2xl bg-white border border-navy/10 overflow-hidden shadow-sm">
+                  <div onclick="activateYouTubeFacade(this, '${escapeHTML(v.ytId)}', '${escapeHTML(v.title).replace(/'/g, "\\'")}')" class="aspect-video w-full relative bg-navy-dark cursor-pointer group overflow-hidden">
+                    <img src="https://img.youtube.com/vi/${escapeHTML(v.ytId.trim())}/hqdefault.jpg" alt="${escapeHTML(v.title)}" loading="lazy" class="w-full h-full object-cover" />
+                    <div class="absolute inset-0 bg-navy-dark/30 group-hover:bg-navy-dark/15 transition-all flex items-center justify-center">
+                      <div class="w-14 h-14 rounded-full bg-saffron/95 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
+                        <i data-lucide="play" class="w-6 h-6 fill-current ml-0.5"></i>
+                      </div>
+                    </div>
+                    ${v.tag ? `<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy/85 text-amber-gold text-[10px] font-extrabold uppercase tracking-wider">${escapeHTML(v.tag)}</span>` : ''}
+                    ${v.duration ? `<span class="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-black/75 text-white text-[11px] font-bold">${escapeHTML(v.duration)}</span>` : ''}
+                  </div>
+                  <div class="p-3.5">
+                    <div class="font-display font-bold text-sm sm:text-base text-navy leading-snug">${escapeHTML(v.title)}</div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      } else if (batch.status === 'upcoming') {
+        slot.innerHTML = `
+          <div class="rounded-3xl bg-white border border-navy/10 p-6 sm:p-8 text-center space-y-4 shadow-sm">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-saffron-soft text-saffron text-xs font-extrabold uppercase tracking-wider">
+              <i data-lucide="film" class="w-3.5 h-3.5"></i> Premieres on Deeksha Day (Jan 3)
+            </span>
+            <h4 class="font-display text-xl sm:text-2xl font-black text-navy">
+              Premieres on Deeksha Day (Jan 3) — Follow @yltpkerala_aol
+            </h4>
+            <p class="text-sm text-navy/70 max-w-xl mx-auto">
+              The 1:30 highlight film and participant experience-sharing stories for <strong>${escapeHTML(batch.title)}</strong> will drop right here as the batch concludes.
+            </p>
+            <div class="pt-1">
+              <a href="${escapeHTML(siteConfig.social.instagramUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-navy hover:bg-navy-light text-white text-xs sm:text-sm font-bold transition-all">
+                <span>Follow @yltpkerala_aol</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-amber-gold"></i>
+              </a>
+            </div>
+          </div>
+        `;
+      } else {
+        slot.innerHTML = `
+          <div class="rounded-2xl bg-white border border-navy/10 px-5 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-red-50 text-red-600 flex items-center justify-center shrink-0">
+                <i data-lucide="youtube" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="font-display font-bold text-sm text-navy">Batch Highlight Videos</div>
+                <div class="text-xs text-navy/65">Experience sharing clips for this batch are being uploaded to @yltpkerala_aol.</div>
+              </div>
+            </div>
+            <a href="${escapeHTML(batch.playlistUrl || siteConfig.social.youtubeUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-navy hover:bg-saffron text-white text-xs font-bold transition-all shrink-0">
+              <span>Visit YouTube Channel</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        `;
+      }
+    }
+
+    function renderBatchDayTabs(batch) {
+      const photos = Array.isArray(batch.photos) ? batch.photos : [];
+      const uniqueDays = [...new Set(photos.map(p => p.day).filter(Boolean))];
+      const tabsEl = document.getElementById('batch-day-tabs');
+      if (!tabsEl) return;
+
+      if (uniqueDays.length <= 1) {
+        tabsEl.innerHTML = '';
+        return;
+      }
+
+      const days = ['All', ...uniqueDays];
+      tabsEl.innerHTML = days.map((d) => `
+        <button type="button" onclick="setBatchDay('${escapeHTML(d).replace(/'/g, "\\'")}')" class="px-3.5 py-2 rounded-full text-xs font-bold transition-all shrink-0 ${d === activeBatchDay ? 'bg-saffron text-white shadow-sm' : 'bg-white border border-navy/10 text-navy/75 hover:border-saffron'}">${escapeHTML(d)}</button>
+      `).join('');
+    }
+
+    function setBatchDay(day) {
+      activeBatchDay = day;
+      const batch = getBatchById(activeBatchId);
+      if (!batch) return;
+      renderBatchDayTabs(batch);
+      renderBatchPhotoGrid(batch);
+    }
+
+    function renderBatchPhotoGrid(batch) {
+      const photos = Array.isArray(batch.photos) ? batch.photos : [];
+      currentFilteredPhotos = activeBatchDay === 'All' ? photos : photos.filter(i => i.day === activeBatchDay);
+
+      document.getElementById('batch-gallery-heading').textContent = batch.status === 'upcoming'
+        ? 'Journey Preview: Day 1 to Day 7'
+        : `${batch.title} — Photo Gallery`;
+
+      const grid = document.getElementById('batch-photo-grid');
+      if (!grid) return;
+
+      if (!currentFilteredPhotos.length) {
+        grid.innerHTML = `<div class="col-span-full rounded-2xl bg-white border border-navy/10 p-6 text-center text-sm text-navy/60 font-medium">Photos for this batch will appear here soon.</div>`;
+        return;
+      }
+
+      grid.innerHTML = currentFilteredPhotos.map((item, idx) => `
+        <div onclick="openLightboxByIndex(${idx})" class="cursor-pointer group rounded-2xl overflow-hidden bg-white border border-navy/10 shadow-sm hover:-translate-y-1 transition-all">
+          <div class="aspect-[4/3] w-full overflow-hidden bg-navy-dark">
+            ${renderMediaImageOrSVG(item.src, item.title, item.day || 'Moment', item.title, item.colors || batch.colors, Boolean(item.day && item.day.includes('Deeksha')))}
+          </div>
+          <div class="p-3">
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-saffron">${escapeHTML(item.day || 'Moment')}</div>
+            <div class="font-display font-bold text-xs sm:text-sm text-navy truncate">${escapeHTML(item.title)}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function closeBatchModal() {
+      document.getElementById('batch-modal').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function openLightboxByIndex(idx) {
+      if (!currentFilteredPhotos.length) return;
+      activeLightboxIndex = (idx + currentFilteredPhotos.length) % currentFilteredPhotos.length;
+      const item = currentFilteredPhotos[activeLightboxIndex];
+      const batch = getBatchById(activeBatchId);
+
+      document.getElementById('lightbox-day').textContent = item.day || 'Moment';
+      document.getElementById('lightbox-counter').textContent = currentFilteredPhotos.length > 1
+        ? `• ${activeLightboxIndex + 1} / ${currentFilteredPhotos.length}`
+        : '';
+      document.getElementById('lightbox-title').textContent = item.title || 'YLTP Moment';
+      document.getElementById('lightbox-caption').textContent = item.caption || '';
+      document.getElementById('lightbox-artwork').innerHTML = renderMediaImageOrSVG(
+        item.src,
+        item.title,
+        item.title,
+        item.day || 'YLTP Kerala',
+        item.colors || (batch && batch.colors),
+        Boolean(item.day && item.day.includes('Deeksha')),
+        'YLTP KERALA',
+        'object-contain'
+      );
+
+      const showNav = currentFilteredPhotos.length > 1;
+      document.getElementById('lightbox-prev').classList.toggle('hidden', !showNav);
+      document.getElementById('lightbox-next').classList.toggle('hidden', !showNav);
+      document.getElementById('lightbox-modal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function stepLightbox(delta) {
+      openLightboxByIndex(activeLightboxIndex + delta);
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox-modal').classList.add('hidden');
+    }
+
+    window.addEventListener('keydown', (e) => {
+      const lbOpen = !document.getElementById('lightbox-modal')?.classList.contains('hidden');
+      const bmOpen = !document.getElementById('batch-modal')?.classList.contains('hidden');
+      if (e.key === 'Escape') {
+        if (lbOpen) closeLightbox();
+        else if (bmOpen) closeBatchModal();
+      } else if (lbOpen && e.key === 'ArrowRight') {
+        stepLightbox(1);
+      } else if (lbOpen && e.key === 'ArrowLeft') {
+        stepLightbox(-1);
+      }
+    });
+
+    function filterVideos(cat) {
+      activeVideoCategory = cat;
+      document.querySelectorAll('.vid-filter-btn').forEach((btn) => {
+        const active = btn.dataset.vidCat === cat;
+        btn.className = active
+          ? 'vid-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-navy text-white transition-all shrink-0'
+          : 'vid-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white border border-navy/10 text-navy/75 hover:border-saffron transition-all shrink-0';
+      });
+      renderVideoHub();
+    }
+
+    function renderVideoHub() {
+      const grid = document.getElementById('video-hub-grid');
+      if (!grid) return;
+      const list = activeVideoCategory === 'all' ? siteConfig.videos : siteConfig.videos.filter(v => v.category === activeVideoCategory);
+      const labels = { trailers: '1:30 Trailer', experience: 'Experience Sharing', shorts: 'Youth Short' };
+
+      grid.innerHTML = list.map((v) => {
+        const isLiveYT = v.ytId && /^[a-zA-Z0-9_-]{11}$/.test(v.ytId.trim());
+        const thumb = isLiveYT
+          ? `<img src="https://img.youtube.com/vi/${v.ytId.trim()}/hqdefault.jpg" alt="${escapeHTML(v.title)}" loading="lazy" class="w-full h-full object-cover" />`
+          : generateMomentArtworkSVG(labels[v.category] || 'YLTP Video', v.location, v.palette[0], v.palette[1]);
+
+        return `
+          <div class="rounded-3xl bg-white border border-navy/10 overflow-hidden shadow-sm hover:shadow-soft transition-all flex flex-col">
+            <div onclick="activateYouTubeFacade(this, '${escapeHTML(v.ytId)}', '${escapeHTML(v.title).replace(/'/g, "\\'")}')" class="aspect-video w-full relative bg-navy-dark cursor-pointer group overflow-hidden">
+              ${thumb}
+              <div class="absolute inset-0 bg-navy-dark/30 group-hover:bg-navy-dark/15 transition-all flex items-center justify-center">
+                <div class="w-14 h-14 rounded-full bg-saffron/95 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
+                  <i data-lucide="play" class="w-6 h-6 fill-current ml-0.5"></i>
+                </div>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy/85 text-amber-gold text-[10px] font-extrabold uppercase tracking-wider">${labels[v.category] || 'YLTP'}</span>
+              <span class="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-black/75 text-white text-[11px] font-bold">${escapeHTML(v.duration)}</span>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between bg-white">
+              <h3 class="font-display font-bold text-base text-navy leading-snug">${escapeHTML(v.title)}</h3>
+              <div class="flex items-center justify-between text-xs text-navy/55 font-semibold mt-3 pt-3 border-t border-navy/5">
+                <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-saffron"></i> ${escapeHTML(v.location)}</span>
+                <span>${isLiveYT ? 'Play Now' : 'Dropping Soon'}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function activateYouTubeFacade(container, ytId, title) {
+      const cleanId = String(ytId || '').trim();
+      if (/^[a-zA-Z0-9_-]{11}$/.test(cleanId)) {
+        container.onclick = null;
+        container.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${cleanId}?autoplay=1&rel=0" title="${escapeHTML(title)}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+      } else {
+        container.innerHTML = `
+          <div class="w-full h-full bg-navy text-white p-5 flex flex-col items-center justify-center text-center space-y-2.5">
+            <span class="px-2.5 py-1 rounded-full bg-amber-gold text-navy text-[10px] font-extrabold uppercase">Dropping Soon on YouTube</span>
+            <div class="font-display font-bold text-sm sm:text-base">${escapeHTML(title)}</div>
+            <a href="${escapeHTML(siteConfig.social.instagramUrl)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="px-4 py-1.5 rounded-full bg-saffron text-white text-xs font-bold">Watch Reels on @yltpkerala_aol →</a>
+          </div>
+        `;
+      }
+    }
+
+    /* ===========================================================
+       9. NEWSLETTER (GOOGLE SHEETS WEBHOOK) & WHATSAPP COMMUNITY
+    =========================================================== */
+    async function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('nl-name').value.trim();
+      const email = document.getElementById('nl-email').value.trim();
+      const whatsapp = document.getElementById('nl-whatsapp').value.trim();
+      const district = document.getElementById('nl-district').value;
+      if (!name || !email || !district) {
+        return showToast('Please fill in your name, email, and district.', 'error');
+      }
+
+      const btn = document.getElementById('nl-submit-btn');
+      const lbl = document.getElementById('nl-submit-label');
+      const okMsg = document.getElementById('nl-success-msg');
+      btn.disabled = true;
+      lbl.textContent = 'Subscribing...';
+
+      const payload = { name, email, whatsapp, district, submittedAt: new Date().toISOString() };
+
+      try {
+        if (siteConfig.newsletterWebhookUrl && siteConfig.newsletterWebhookUrl.trim() && !siteConfig.newsletterWebhookUrl.includes('PASTE_YOUR')) {
+          await fetch(siteConfig.newsletterWebhookUrl.trim(), {
+            method: 'POST',
+            mode: 'no-cors',
+            body: JSON.stringify(payload),
+          });
+        }
+      } catch (err) {}
+
+      btn.disabled = false;
+      lbl.textContent = 'Subscribe for Updates';
+      okMsg.classList.remove('hidden');
+      e.target.reset();
+      launchConfetti();
+      showToast(`Welcome ${name}! You're subscribed for YLTP Kerala updates.`, 'success');
+    }
+
+    function handleWhatsAppCommunityClick() {
+      const url = (siteConfig.whatsappCommunityUrl || '').trim();
+      if (url) {
+        window.open(url, '_blank', 'noopener,noreferrer');
+      } else {
+        showToast('Community Link Updating Soon — subscribe above to get the invite first!', 'info');
+        document.getElementById('nl-name')?.focus({ preventScroll: true });
+      }
+    }
+
+    /* ===========================================================
+       10. UI UTILITIES (MOBILE MENU, REVEAL, TICKERS, CONFETTI)
+    =========================================================== */
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu')?.classList.toggle('hidden');
+    }
+
+    function initScrollRevealAndTickers() {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) {
+            en.target.classList.add('visible');
+            obs.unobserve(en.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+      const tObs = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) {
+            const target = parseInt(en.target.dataset.target, 10) || 0;
+            const start = performance.now();
+            const step = (ts) => {
+              const p = Math.min(1, (ts - start) / 1100);
+              en.target.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+              if (p < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+            tObs.unobserve(en.target);
+          }
+        });
+      }, { threshold: 0.35 });
+      document.querySelectorAll('.ticker').forEach(t => tObs.observe(t));
+    }
+
+    function showToast(message, type = 'success') {
+      const c = document.getElementById('toast-container');
+      if (!c) return;
+      const styles = {
+        success: 'bg-navy text-white border-saffron',
+        info: 'bg-white text-navy border-amber-gold',
+        error: 'bg-red-600 text-white border-red-400',
+      };
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto px-4 py-3 rounded-2xl border shadow-xl text-xs sm:text-sm font-bold transition-all duration-300 ${styles[type] || styles.success}`;
+      el.textContent = message;
+      c.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 300);
+      }, 3600);
+    }
+
+    function launchConfetti() {
+      const canvas = document.getElementById('confetti-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const colors = ['#F26B1D', '#F59E0B', '#0B2545', '#10B981', '#EC4899'];
+      const pts = Array.from({ length: 85 }, () => ({
+        x: canvas.width * (0.2 + Math.random() * 0.6),
+        y: canvas.height * 0.55,
+        vx: (Math.random() - 0.5) * 14,
+        vy: -Math.random() * 14 - 5,
+        s: 6 + Math.random() * 6,
+        r: Math.random() * Math.PI * 2,
+        vr: (Math.random() - 0.5) * 0.25,
+        c: colors[Math.floor(Math.random() * colors.length)],
+        life: 1,
+      }));
+      let f = 0;
+      const loop = () => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        let alive = false;
+        pts.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.36;
+          p.r += p.vr;
+          p.life -= 0.015;
+          if (p.life > 0 && p.y < canvas.height + 30) {
+            alive = true;
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, p.life);
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.r);
+            ctx.fillStyle = p.c;
+            ctx.fillRect(-p.s / 2, -p.s / 2, p.s, p.s * 0.6);
+            ctx.restore();
+          }
+        });
+        if (alive && ++f < 135) requestAnimationFrame(loop);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      };
+      requestAnimationFrame(loop);
+    }
+
+    /* ===========================================================
+       11. BOOTSTRAP
+    =========================================================== */
+    window.addEventListener('DOMContentLoaded', async () => {
+      initRefBanner();
+      await loadExternalConfig();
+      applyConfigToDOM();
+      setInterval(updateLifecycleAndCountdown, 1000);
+      initScrollRevealAndTickers();
+    });
+  </script>
+</body>
+</html>
