@@ -9,6 +9,23 @@
   "venueFullName": "The Art of Living Kothamangalam Njyanakshetram (TOK)",
   "venueAddress": "The Art of Living Kothamangalam Njyanakshetram, Varapetty, Varapetty P.O., Kothamangalam, Kerala 686691",
   "venueMapUrl": "https://www.google.com/maps/search/?api=1&query=The+Art+of+Living+Kothamangalam+Njyanakshetram+Varapetty+Kothamangalam+Kerala+686691",
+  "travelChips": [
+    {
+      "label": "Nearest Bus Stand",
+      "value": "Kothamangalam KSRTC",
+      "icon": "bus"
+    },
+    {
+      "label": "Nearest Railway Station",
+      "value": "Aluva / Ernakulam",
+      "icon": "train-front"
+    },
+    {
+      "label": "Nearest Airport",
+      "value": "Cochin Int'l Airport (COK)",
+      "icon": "plane"
+    }
+  ],
   "ageGroup": "18 – 40 Years",
   "regLink": "https://aolt.in/1065446",
   "regDisplay": "aolt.in/1065446",
@@ -16,10 +33,22 @@
   "showDonation": false,
   "donationText": "",
   "coordinators": [
-    { "name": "Syam", "phone": "+917012539490" },
-    { "name": "Ayana", "phone": "+918590635519" },
-    { "name": "Devakrishnan", "phone": "+918113091096" },
-    { "name": "Harishma", "phone": "+917592920487" }
+    {
+      "name": "Syam",
+      "phone": "+917012539490"
+    },
+    {
+      "name": "Ayana",
+      "phone": "+918590635519"
+    },
+    {
+      "name": "Devakrishnan",
+      "phone": "+918113091096"
+    },
+    {
+      "name": "Harishma",
+      "phone": "+917592920487"
+    }
   ],
   "social": {
     "instagramUrl": "https://www.instagram.com/yltpkerala_aol?evlk=MTkzdGhqOTBwN2VnNw%3D%3D&utm_source=qr",
@@ -36,7 +65,10 @@
       "duration": "1:30",
       "location": "Kothamangalam TOK",
       "ytId": "",
-      "palette": ["#0B2545", "#F26B1D"]
+      "palette": [
+        "#0B2545",
+        "#F26B1D"
+      ]
     },
     {
       "id": "vid-exp-1",
@@ -45,7 +77,10 @@
       "duration": "1:45",
       "location": "YLTP Kerala Alumni",
       "ytId": "",
-      "palette": ["#1E3A8A", "#F59E0B"]
+      "palette": [
+        "#1E3A8A",
+        "#F59E0B"
+      ]
     },
     {
       "id": "vid-short-1",
@@ -54,7 +89,10 @@
       "duration": "0:32",
       "location": "YLTP Kerala",
       "ytId": "",
-      "palette": ["#0D3B2E", "#EAB308"]
+      "palette": [
+        "#0D3B2E",
+        "#EAB308"
+      ]
     },
     {
       "id": "vid-short-2",
@@ -63,7 +101,10 @@
       "duration": "0:42",
       "location": "Kerala Youth",
       "ytId": "",
-      "palette": ["#1E1B4B", "#F59E0B"]
+      "palette": [
+        "#1E1B4B",
+        "#F59E0B"
+      ]
     }
   ],
   "batches": [
@@ -79,18 +120,93 @@
       "coverPhoto": "",
       "deekshaCaption": "Deeksha Day Group Photo — January 3, 2027",
       "deekshaSubcaption": "Day 1 Strangers → Day 7 Family",
-      "colors": ["#0B2545", "#F26B1D"],
+      "colors": [
+        "#0B2545",
+        "#F26B1D"
+      ],
       "playlistUrl": "",
       "videos": [],
       "photos": [
-        { "day": "Day 1", "title": "Arrival & Icebreakers", "caption": "Checking in at Kothamangalam TOK at 4:00 PM — instant smiles and first friendships.", "src": "", "colors": ["#0B2545", "#F26B1D"] },
-        { "day": "Day 2", "title": "Morning Breath & Energy", "caption": "Sunrise yoga, energizers, and breaking mental barriers together.", "src": "", "colors": ["#D97706", "#F59E0B"] },
-        { "day": "Day 3", "title": "Fearless Speaking & Team Games", "caption": "High-energy outdoor teamwork challenges smashing stage fear.", "src": "", "colors": ["#0D3B2E", "#10B981"] },
-        { "day": "Day 4", "title": "Deep Silence & Inner Clarity", "caption": "Guided meditation sessions replacing overthinking with calm focus.", "src": "", "colors": ["#1E3A8A", "#3B82F6"] },
-        { "day": "Day 5", "title": "Grassroots Community Action", "caption": "Youth stepping out together to uplift local communities with joy.", "src": "", "colors": ["#9A3412", "#F59E0B"] },
-        { "day": "Day 6", "title": "Evening Music, Reflections & Celebration", "caption": "Unforgettable acoustic music, heartfelt sharing, and pure celebration.", "src": "", "colors": ["#312E81", "#EC4899"] },
-        { "day": "Day 7 • Deeksha", "title": "Deeksha Ceremony & New Beginnings", "caption": "Stepping out as confident, service-minded leaders for life.", "src": "", "colors": ["#0B2545", "#F59E0B"] },
-        { "day": "Day 7 • Deeksha", "title": "The Family Group Photo", "caption": "Day 1 strangers leaving as lifelong Kerala youth family.", "src": "", "colors": ["#B45309", "#F26B1D"] }
+        {
+          "day": "Day 1",
+          "title": "Arrival & Icebreakers",
+          "caption": "Checking in at Kothamangalam TOK at 4:00 PM — instant smiles and first friendships.",
+          "src": "",
+          "colors": [
+            "#0B2545",
+            "#F26B1D"
+          ]
+        },
+        {
+          "day": "Day 2",
+          "title": "Morning Breath & Energy",
+          "caption": "Sunrise yoga, energizers, and breaking mental barriers together.",
+          "src": "",
+          "colors": [
+            "#D97706",
+            "#F59E0B"
+          ]
+        },
+        {
+          "day": "Day 3",
+          "title": "Fearless Speaking & Team Games",
+          "caption": "High-energy outdoor teamwork challenges smashing stage fear.",
+          "src": "",
+          "colors": [
+            "#0D3B2E",
+            "#10B981"
+          ]
+        },
+        {
+          "day": "Day 4",
+          "title": "Deep Silence & Inner Clarity",
+          "caption": "Guided meditation sessions replacing overthinking with calm focus.",
+          "src": "",
+          "colors": [
+            "#1E3A8A",
+            "#3B82F6"
+          ]
+        },
+        {
+          "day": "Day 5",
+          "title": "Grassroots Community Action",
+          "caption": "Youth stepping out together to uplift local communities with joy.",
+          "src": "",
+          "colors": [
+            "#9A3412",
+            "#F59E0B"
+          ]
+        },
+        {
+          "day": "Day 6",
+          "title": "Evening Music, Reflections & Celebration",
+          "caption": "Unforgettable acoustic music, heartfelt sharing, and pure celebration.",
+          "src": "",
+          "colors": [
+            "#312E81",
+            "#EC4899"
+          ]
+        },
+        {
+          "day": "Day 7 • Deeksha",
+          "title": "Deeksha Ceremony & New Beginnings",
+          "caption": "Stepping out as confident, service-minded leaders for life.",
+          "src": "",
+          "colors": [
+            "#0B2545",
+            "#F59E0B"
+          ]
+        },
+        {
+          "day": "Day 7 • Deeksha",
+          "title": "The Family Group Photo",
+          "caption": "Day 1 strangers leaving as lifelong Kerala youth family.",
+          "src": "",
+          "colors": [
+            "#B45309",
+            "#F26B1D"
+          ]
+        }
       ]
     },
     {
@@ -105,13 +221,43 @@
       "coverPhoto": "",
       "deekshaCaption": "Deeksha Day Group Photo — June 2026",
       "deekshaSubcaption": "Kothamangalam TOK Family",
-      "colors": ["#0D3B2E", "#F59E0B"],
+      "colors": [
+        "#0D3B2E",
+        "#F59E0B"
+      ],
       "playlistUrl": "",
       "videos": [],
       "photos": [
-        { "day": "Group", "title": "Deeksha Day Celebrations", "caption": "Upload your real June 2026 photos to assets/gallery/june-2026/ and paste their paths in src.", "src": "", "colors": ["#0D3B2E", "#10B981"] },
-        { "day": "Activities", "title": "Outdoor Team Challenges", "caption": "High-energy teamwork and leadership tasks.", "src": "", "colors": ["#0B2545", "#F26B1D"] },
-        { "day": "Moments", "title": "Evening Music & Bonding", "caption": "Laughter, reflections, and friendships built to last.", "src": "", "colors": ["#1E3A8A", "#F59E0B"] }
+        {
+          "day": "Group",
+          "title": "Deeksha Day Celebrations",
+          "caption": "Upload your real June 2026 photos to assets/gallery/june-2026/ and paste their paths in src.",
+          "src": "",
+          "colors": [
+            "#0D3B2E",
+            "#10B981"
+          ]
+        },
+        {
+          "day": "Activities",
+          "title": "Outdoor Team Challenges",
+          "caption": "High-energy teamwork and leadership tasks.",
+          "src": "",
+          "colors": [
+            "#0B2545",
+            "#F26B1D"
+          ]
+        },
+        {
+          "day": "Moments",
+          "title": "Evening Music & Bonding",
+          "caption": "Laughter, reflections, and friendships built to last.",
+          "src": "",
+          "colors": [
+            "#1E3A8A",
+            "#F59E0B"
+          ]
+        }
       ]
     },
     {
@@ -123,16 +269,46 @@
       "title": "YLTP Kerala — Best Moments",
       "venue": "Across Kerala",
       "description": "A curated collection of favorite candid photos, laughter, and breakthrough clips from past YLTP Kerala batches.",
-      "coverPhoto": "",
+      "coverPhoto": "./assets/gallery/past-kerala-highlights/cover.jpg",
       "deekshaCaption": "YLTP Kerala Youth Community",
       "deekshaSubcaption": "7 Days to Reset, Rise & Lead",
-      "colors": ["#1E1B4B", "#F26B1D"],
+      "colors": [
+        "#1E1B4B",
+        "#F26B1D"
+      ],
       "playlistUrl": "",
       "videos": [],
       "photos": [
-        { "day": "Highlights", "title": "Candid Smiles & Laughter", "caption": "Upload past batch highlight shots to assets/gallery/highlights/ and paste their paths in src.", "src": "", "colors": ["#1E1B4B", "#F26B1D"] },
-        { "day": "Highlights", "title": "Sunrise Yoga & Breathwork", "caption": "Starting every morning energized together.", "src": "", "colors": ["#B45309", "#F59E0B"] },
-        { "day": "Highlights", "title": "Lifelong Friendships", "caption": "From across all 14 districts of Kerala.", "src": "", "colors": ["#0B2545", "#10B981"] }
+        {
+          "day": "Highlights",
+          "title": "Candid Smiles & Laughter",
+          "caption": "Upload past batch highlight shots to assets/gallery/highlights/ and paste their paths in src.",
+          "src": "",
+          "colors": [
+            "#1E1B4B",
+            "#F26B1D"
+          ]
+        },
+        {
+          "day": "Highlights",
+          "title": "Sunrise Yoga & Breathwork",
+          "caption": "Starting every morning energized together.",
+          "src": "",
+          "colors": [
+            "#B45309",
+            "#F59E0B"
+          ]
+        },
+        {
+          "day": "Highlights",
+          "title": "Lifelong Friendships",
+          "caption": "From across all 14 districts of Kerala.",
+          "src": "",
+          "colors": [
+            "#0B2545",
+            "#10B981"
+          ]
+        }
       ]
     }
   ]
