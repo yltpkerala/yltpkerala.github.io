@@ -210,57 +210,6 @@
       ]
     },
     {
-      "id": "june-2026-kothamangalam",
-      "featured": false,
-      "status": "archived",
-      "badge": "Past Batch",
-      "subtitle": "7-Day Residential Batch",
-      "title": "June 21 – 27, 2026",
-      "venue": "Kothamangalam TOK",
-      "description": "Unforgettable monsoon mornings, outdoor team challenges, and Deeksha celebrations at Kothamangalam Jnana Kshethram.",
-      "coverPhoto": "",
-      "deekshaCaption": "Deeksha Day Group Photo — June 2026",
-      "deekshaSubcaption": "Kothamangalam TOK Family",
-      "colors": [
-        "#0D3B2E",
-        "#F59E0B"
-      ],
-      "playlistUrl": "",
-      "videos": [],
-      "photos": [
-        {
-          "day": "Group",
-          "title": "Deeksha Day Celebrations",
-          "caption": "Upload your real June 2026 photos to assets/gallery/june-2026/ and paste their paths in src.",
-          "src": "",
-          "colors": [
-            "#0D3B2E",
-            "#10B981"
-          ]
-        },
-        {
-          "day": "Activities",
-          "title": "Outdoor Team Challenges",
-          "caption": "High-energy teamwork and leadership tasks.",
-          "src": "",
-          "colors": [
-            "#0B2545",
-            "#F26B1D"
-          ]
-        },
-        {
-          "day": "Moments",
-          "title": "Evening Music & Bonding",
-          "caption": "Laughter, reflections, and friendships built to last.",
-          "src": "",
-          "colors": [
-            "#1E3A8A",
-            "#F59E0B"
-          ]
-        }
-      ]
-    },
-    {
       "id": "past-kerala-highlights",
       "featured": false,
       "status": "highlights",
