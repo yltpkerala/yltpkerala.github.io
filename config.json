@@ -208,57 +208,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "past-kerala-highlights",
-      "featured": false,
-      "status": "highlights",
-      "badge": "Pan-Kerala Highlights",
-      "subtitle": "Throwback Collection",
-      "title": "YLTP Kerala — Best Moments",
-      "venue": "Across Kerala",
-      "description": "A curated collection of favorite candid photos, laughter, and breakthrough clips from past YLTP Kerala batches.",
-      "coverPhoto": "./assets/gallery/past-kerala-highlights/cover.jpg",
-      "deekshaCaption": "YLTP Kerala Youth Community",
-      "deekshaSubcaption": "7 Days to Reset, Rise & Lead",
-      "colors": [
-        "#1E1B4B",
-        "#F26B1D"
-      ],
-      "playlistUrl": "",
-      "videos": [],
-      "photos": [
-        {
-          "day": "Highlights",
-          "title": "Candid Smiles & Laughter",
-          "caption": "Upload past batch highlight shots to assets/gallery/highlights/ and paste their paths in src.",
-          "src": "",
-          "colors": [
-            "#1E1B4B",
-            "#F26B1D"
-          ]
-        },
-        {
-          "day": "Highlights",
-          "title": "Sunrise Yoga & Breathwork",
-          "caption": "Starting every morning energized together.",
-          "src": "",
-          "colors": [
-            "#B45309",
-            "#F59E0B"
-          ]
-        },
-        {
-          "day": "Highlights",
-          "title": "Lifelong Friendships",
-          "caption": "From across all 14 districts of Kerala.",
-          "src": "",
-          "colors": [
-            "#0B2545",
-            "#10B981"
-          ]
-        }
-      ]
     }
   ]
 }
