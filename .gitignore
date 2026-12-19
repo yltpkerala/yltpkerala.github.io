@@ -1,0 +1,9 @@
+﻿# Local secrets & admin artifacts (NEVER push to public GitHub Pages)
+.env
+.env.*
+*.log
+yltp_admin.py
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
